@@ -1927,11 +1927,12 @@ PART 2 — Configure Directed AI Match Rules:
       Screen 1: Display Name → {Entity}_MatchReindex_v{N} → OK
       Screen 2:
         Process: MDMMatchReindex
+        Location: {project folder}
         Business Entity: {entity}
         Record Type: Source  ← CRITICAL: must be Source, not Master
           Match keys live on source records. Record Type: Master
           does not regenerate match keys and M&M will find 0 pairs.
-        Match Model: {match model name}
+        NOTE: there is no Match Model selection on this job.
       → Save → Run → wait Succeeded → then re-run M&M
 
       Merge threshold default is 90 (Automated Merge). For Organization
@@ -2256,8 +2257,23 @@ Step 1 — Upload File:
   Upload your CSV. Preview confirms columns parsed correctly.
   Scroll down and configure ALL settings on this page:
 
-  Source System:       Select your custom source system (e.g. netsuite_meridian)
-    ⚠️ NEVER leave as "Default" — records loaded via Default cannot be edited afterward.
+  ┌─────────────────────────────────────────────────────────────────┐
+  │ ⛔ SOURCE SYSTEM — STOP. VERIFY BEFORE CLICKING NEXT.           │
+  │                                                                 │
+  │ Select the NAMED source system for this file:                   │
+  │   netsuite_meridian / coupa_nexus / fieldglass_nexus / etc.     │
+  │                                                                 │
+  │ NEVER leave as "Default".                                       │
+  │                                                                 │
+  │ Records loaded under Default:                                   │
+  │   • Are not attributed to any source system                     │
+  │   • Do not apply survivorship rules                             │
+  │   • Cannot show source system in the Source Records panel       │
+  │   • Require a full purge and reload to fix — there is no        │
+  │     in-place correction                                         │
+  │                                                                 │
+  │ CONFIRM: Source System field shows the named system before Next │
+  └─────────────────────────────────────────────────────────────────┘
 
   Force Record Update: ENABLE
     Ensures records import regardless of source last-updated date comparison.
