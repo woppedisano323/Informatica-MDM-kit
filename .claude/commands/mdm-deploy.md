@@ -427,8 +427,9 @@ Print after the consultant confirms, then wait:
   after records are added to the entity.
 
   Planned:
-    {MER_AccountMaster} → Customer B2B | prefix {MER} | length 17
-    {MER_VendorMaster}  → Supplier/Vendor | prefix {MRV} | length 17
+    {Entity 1} → {Record Type} | prefix {PREFIX} | length {N}
+    {Entity 2} → {Record Type} | prefix {PREFIX} | length {N}
+    (from Sheet 3 of Discovery Workbook — one row per entity)
 
   Recovery: Purge all records, then update. Full data reload required.
 
@@ -2071,8 +2072,9 @@ first File Import. You do NOT repeat it for each source file.
 
 Multi-entity deployments: run this job separately for EACH custom
 entity before importing into that entity:
-  → Run for MER_AccountMaster → import all AccountMaster files
-  → Run for MER_VendorMaster  → import all VendorMaster files
+  → Run for {Entity 1} → import all {Entity 1} source files
+  → Run for {Entity 2} → import all {Entity 2} source files
+  (repeat for each entity defined in Sheet 3)
 
 Skip for predefined entities (c360.person and copies) — their
 indexes are pre-built by the platform.
@@ -2087,10 +2089,10 @@ What to do:
 ```
 Screen 1 — Job header (appears immediately after Create):
   Index:        auto-generated — leave as-is
-  Display Name: {Entity}_MDMSearchIndex  (e.g., MER_VendorMaster_SearchIndex)
+  Display Name: {Entity}_MDMSearchIndex  (e.g., {Entity}_SearchIndex)
   Internal ID:  auto-generated from Display Name — leave as-is
   Description:  (optional — leave blank)
-  Location:     {project folder}  (e.g., Meridian MDM PostMA)
+  Location:     {project folder}
   → OK
 
 Screen 2 — Job configuration:
@@ -2252,7 +2254,7 @@ Step 1 — Upload File:
   │ ⛔ SOURCE SYSTEM — STOP. VERIFY BEFORE CLICKING NEXT.           │
   │                                                                 │
   │ Select the NAMED source system for this file:                   │
-  │   netsuite_meridian / coupa_nexus / fieldglass_nexus / etc.     │
+  │   {source system internal ID from Sheet 2 of Discovery Workbook}│
   │                                                                 │
   │ NEVER leave as "Default".                                       │
   │                                                                 │
@@ -2313,10 +2315,9 @@ Step 2 — Map Fields:
 
   Save the mapping — name it after the entity AND source system:
     Convention: {EntityInternalId}_{SourceSystemDisplayName}
-    Examples:   MER_AccountMaster_Salesforce
-                MER_AccountMaster_HubSpot
-                MER_AccountMaster_Zendesk
-                MER_VendorMaster_NetSuite
+    Examples:   {Entity}_{SourceSystem1}
+                {Entity}_{SourceSystem2}
+                {Entity}_{SourceSystem3}
     In the Save Field Mappings section at the bottom of the mapper:
     → Select "Save as a new mapping" → enter name → the mapping is saved for reuse.
     For subsequent sources on the same entity: apply the saved mapping as a starting
@@ -2538,7 +2539,7 @@ JOB IMMUTABILITY — you cannot edit M&M or reindex jobs after creation.
   If the match model version changes (new version published after a rule
   edit), you must CREATE A NEW JOB — you cannot update the existing one.
   Name jobs with a version suffix to track this:
-    MER_AccountMaster_MatchMerge_v1, v2, v3...
+    {Entity}_MatchMerge_v1, v2, v3...
   Old jobs are harmless — leave them, they just won't run again.
 
 MERGE THRESHOLD — default Automated Merge lower bound is 90.
@@ -2654,7 +2655,7 @@ Use case validation — check in Customer 360:
   ✅ Source Records panel group shows each contributing source system
   ✅ Green-highlighted fields = highest-trust source survivorship winners
   ✅ Number of golden records < total source records loaded
-     (duplicates consolidated — e.g., 64 source records → ~43 golden records)
+     (duplicates consolidated — fewer golden records than total source records ingested)
 
 ⚠️ Source Records not visible after M&M shows Succeeded?
    For blank-canvas custom entities, Source Records is a panel group BELOW the
@@ -2807,12 +2808,12 @@ Session record:
 If you need to re-run any step or debug an issue, return to this
 session and describe what you see — I can walk you through it.
 
-Post-deployment API quick reference:
-  Seed a record (REST, ≤50):  POST /business-entity/.../entity/c360.person?sourceSystem=&sourcePKey=
-  Trigger M&M:                POST /job/.../jobInstance/MatchMerge
-  Poll job status:            GET  /job/.../jobInstance/<jobInstanceId>
-  Search records:             POST /search/.../search
-  Read golden record:         GET  /business-entity/.../entity/c360.person/<businessId>
-  Read source xref:           GET  /business-entity/.../entity/c360.person/<businessId>/xref
+Phase 4 — Governance Workflow:
+  Your golden records are live. The next phase configures an approval
+  workflow so business users can request record changes and a steward
+  reviews them before they are applied.
+
+  Run:
+    /mdm-operate {output_dir}/MDM_Discovery_{Client}.xlsx
 ```
 
