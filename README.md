@@ -88,15 +88,15 @@ Blank workbooks for starting a new engagement — copy and rename with the clien
 
 ## Examples
 
-Reference run: `examples/PROFILE-TEST-001/`
+Reference run: `examples/FSI/`
 
 FSI scenario with three source systems (ORION wealth management, ENCOMPASS loan origination, FiServ core banking). 100-row dirty source files with deliberate DQ issues — designed to demonstrate all profiling findings and CDI transformation recommendations.
 
 | File | Contents |
 |------|----------|
-| `MDM-PROFILE-TEST-001-20261027_ORION_CLIENTS_DIRTY.csv` | 100 rows — phone format mix, state variants, postal 5+4 |
-| `MDM-PROFILE-TEST-001-20261027_ENCOMPASS_LOAN_CUSTOMERS_DIRTY.csv` | 100 rows — mixed birth_date formats, 15% null phone |
-| `MDM-PROFILE-TEST-001-20261027_FISERVER_CUSTOMERS_DIRTY.csv` | 100 rows — phone as numeric, 13% null email, mixed birth_date |
+| `ORION_CLIENTS.csv` | 100 rows — phone format mix, state variants, postal 5+4 |
+| `ENCOMPASS_LOAN_CUSTOMERS.csv` | 100 rows — mixed birth_date formats, 15% null phone |
+| `FISERVER_CUSTOMERS.csv` | 100 rows — phone as numeric, 13% null email, mixed birth_date |
 | `MDM_Profile_DQ_FSI.xlsx` | Populated profile/DQ workbook from actual IDMC profiling runs |
 
 ---

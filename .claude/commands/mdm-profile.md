@@ -38,7 +38,7 @@ Results feed back into the Discovery Workbook:
 
 Accepts the same `--test` flag as `/mdm-setup`:
 - `/mdm-profile --test` — auto-generate test run ID (`MDM-PROFILE-TEST-{NNN}-{YYYYMMDD}`)
-- `/mdm-profile --test PROFILE-TEST-001-20261027` — reference a specific test run
+- `/mdm-profile --test FSI` — reference a specific test run
 - File path beginning with `MDM-` auto-extracts the run ID
 
 When test mode is active, prefix workbook file names and sheet headers with `[TEST-{NNN}]`.

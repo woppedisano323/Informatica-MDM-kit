@@ -123,7 +123,7 @@ After filling Sheets 2–9, print:
   /mdm-operate ~/Downloads/MDM_Discovery_FsiDemo.xlsx
 
 The profiling results for this FSI scenario are in:
-  examples/PROFILE-TEST-001/MDM_Profile_DQ_FSI.xlsx
+  examples/FSI/MDM_Profile_DQ_FSI.xlsx
 ```
 
 ---

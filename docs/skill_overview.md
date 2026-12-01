@@ -199,7 +199,7 @@ Each skill gates the next. `/mdm-deploy` validates that Sheet 9 (Profiling Resul
 
 ---
 
-## Verified Test Run: PROFILE-TEST-001 (2026-10-27/28)
+## Verified Test Run: FSI (2026-10-27/28)
 
 FSI scenario — three source systems, blank-canvas entity, CDI load, M&M verification.
 
@@ -216,4 +216,4 @@ FSI scenario — three source systems, blank-canvas entity, CDI load, M&M verifi
 
 **MDM-TEST-001 results:** 32 source records → 17 golden records (15 merges). James Morrison: 3 contributing source records → 1 golden record confirmed.
 
-See `examples/PROFILE-TEST-001/` for all source files and populated output workbook.
+See `examples/FSI/` for all source files and populated output workbook.
