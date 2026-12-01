@@ -1,0 +1,101 @@
+user_id,first_name,last_name,birth_date,street_address,city,state,zip_code,phone,email,username,account_status,total_orders,cart_abandonment_rate,preferred_category,signup_date
+USR-001,Christopher,Lee,1985-02-17,3301 Haven Ave,Rancho Cucamonga,CA,91730,951.345.6789,christopher.lee@gmail.com,christopherlee00,Active,1,5.0,Electronics,2021-03-14
+USR-002,JENNIFER,WILLIAMS,1990-06-25,728 Citrus Ave,Fontana,CA,92335,(951) 723-4561,jwilliams@yahoo.com,jenniferwilliams01,Active,8,8.7,Apparel,2021-07-22
+USR-003,Thomas,Kim,1972-12-03,512 Orange Street,Redlands,CA,92373,(951) 876-5432,,thomaskim02,Active,15,12.4,Home & Garden,2022-01-09
+USR-004,Kevin,Johnson,1988-08-19,2250 Roy Rogers Dr,Victorville,CA,92392,760.555.1234,kevin_johnson@outlook.com,kevinjohnson03,Active,22,16.1,Beauty,2022-05-18
+USR-005,Patricia,Davis,04/11/1965,831 Magnolia Ave,Ontario,CA,91762,(909) 888-7766,patricia.davis@icloud.com,patriciadavis04,Inactive,29,19.8,Sports,2022-09-30
+USR-006,MICHAEL,CHEN,1980-07-30,1402 Foothill Blvd,Upland,CA,91786,(909) 765-4321,mchen@me.com,michaelchen05,Suspended,36,23.5,Grocery,2023-02-07
+USR-007,Angela,Martinez,1973-01-19,2200 Highland Ave,San Bernardino,CA,92405,(909) 654-3210,angelam@webmail.net,angelamartinez06,Active,43,27.2,Toys,2023-06-15
+USR-008,David,Wilson,1969-08-25,445 Arrow Hwy,Montclair,CA,91763,909.543.2109,david_wilson@email.com,davidwilson07,Active,50,30.9,Automotive,2023-10-28
+USR-009,Karen,Thompson,1983-05-14,7801 Haven Ave,Rancho Cucamonga,CA,91730,(760) 432-1098,karen.thompson@companymail.com,karenthompson08,Active,57,34.6,Electronics,2024-01-05
+USR-010,Steven,Brown,11/02/1991,1550 Kendall Dr,San Bernardino,CA,92407,(760) 321-0987,sbrown@gmail.com,stevenbrown09,Active,64,38.3,Apparel,2024-04-20
+USR-011,NANCY,GARCIA,1957-09-28,2400 E Washington St,Colton,CA,92324,(951) 234-5678,nancyg@yahoo.com,nancygarcia10,Inactive,71,42.0,Home & Garden,2021-03-14
+USR-012,Mark,Anderson,1976-03-07,500 Citrus Ave,Redlands,CA,92373,951.345.7890,mark_anderson@hotmail.com,markanderson11,Suspended,78,45.7,Beauty,2021-07-22
+USR-013,Lisa,White,1984-06-16,777 W Foothill Blvd,Rialto,CA,92376,(909) 456-7891,,lisawhite12,Active,85,49.4,Sports,2022-01-09
+USR-014,Daniel,Harris,1979-12-22,3900 Inland Empire Blvd,Ontario,CA,91764,(760) 567-8901,dharris@icloud.com,danielharris13,Active,92,53.1,Grocery,2022-05-18
+USR-015,Sandra,Clark,02/05/1962,1200 W Colton Ave,Redlands,CA,92374,(951) 678-9012,sandrac@me.com,sandraclark14,Active,99,56.8,Toys,2022-09-30
+USR-016,PAUL,LEWIS,1987-10-10,4580 Ontario Mills Pkwy,Ontario,CA,91764,(909) 789-0123,paul_lewis@webmail.net,paullewis15,Active,106,60.5,Automotive,2023-02-07
+USR-017,Deborah,Robinson,1971-08-14,500 E E St,Ontario,CA,91764,760.890.1234,deborah.robinson@email.com,deborahrobinson16,Inactive,113,64.2,Electronics,2023-06-15
+USR-018,Andrew,Walker,1993-04-29,3201 E Guasti Rd,Ontario,CA,91761,(951) 901-2345,awalker@companymail.com,andrewwalker17,Suspended,120,7.9,Apparel,2023-10-28
+USR-019,Sharon,Hall,1966-07-18,1550 S Grove Ave,Ontario,CA,91761,(909) 012-3456,sharonh@gmail.com,sharonhall18,Active,127,11.6,Home & Garden,2024-01-05
+USR-020,Richard,Allen,11/30/1958,400 N Vineyard Ave,Ontario,CA,91764,(760) 123-4567,richard_allen@yahoo.com,richardallen19,Active,134,15.3,Beauty,2024-04-20
+USR-021,CONNOR,HUGHES,1990-02-14,500 W Valley Blvd,Alhambra,CA,91801,(951) 234-6789,connor.hughes@hotmail.com,connorhughes20,Active,141,19.0,Sports,2021-03-14
+USR-022,Nadia,Flores,1985-07-29,1200 S Garfield Ave,Alhambra,CA,91801,909.345.7892,nflores@outlook.com,nadiaflores21,Active,148,22.7,Grocery,2021-07-22
+USR-023,Tristan,Washington,1978-11-10,800 W Main St,Alhambra,CA,91801,(760) 456-8903,,tristanwashington22,Inactive,155,26.4,Toys,2022-01-09
+USR-024,Yolanda,Butler,1993-04-23,2100 W Commonwealth Ave,Fullerton,CA,91833,(951) 567-9014,yolanda_butler@me.com,yolandabutler23,Suspended,162,30.1,Automotive,2022-05-18
+USR-025,Felix,Simmons,09/05/1981,1500 N Harbor Blvd,Fullerton,CA,91835,(909) 678-0125,felix.simmons@webmail.net,felixsimmons24,Active,169,33.8,Electronics,2022-09-30
+USR-026,ROXANNE,FOSTER,1996-01-18,700 E Chapman Ave,Fullerton,CA,91834,(760) 789-1236,rfoster@email.com,roxannefoster25,Active,176,37.5,Apparel,2023-02-07
+USR-027,Jasper,Gonzales,1974-06-02,300 N State College Blvd,Fullerton,CA,92831,951.890.2347,jasperg@companymail.com,jaspergonzales26,Active,183,41.2,Home & Garden,2023-06-15
+USR-028,Celeste,Bryant,1987-11-14,1900 N Placentia Ave,Fullerton,CA,92831,(909) 901-3458,celeste_bryant@gmail.com,celestebryant27,Active,190,44.9,Beauty,2023-10-28
+USR-029,Orion,Alexander,1992-04-28,600 W Orangethorpe Ave,Fullerton,CA,92832,(760) 012-4569,orion.alexander@yahoo.com,orionalexander28,Inactive,197,48.6,Sports,2024-01-05
+USR-030,Paloma,Russell,10/11/1969,2000 E Orangethorpe Ave,Anaheim,CA,92806,(951) 123-5670,prussell@hotmail.com,palomarussell29,Suspended,4,52.3,Grocery,2024-04-20
+USR-031,SILAS,GRIFFIN,1983-03-24,900 N Magnolia Ave,Anaheim,CA,92801,(909) 234-6781,silasg@outlook.com,silasgriffin30,Active,11,56.0,Toys,2021-03-14
+USR-032,Ingrid,Diaz,1995-08-07,1600 W Lincoln Ave,Anaheim,CA,92801,760.345.7892,ingrid_diaz@icloud.com,ingriddiaz31,Active,18,59.7,Automotive,2021-07-22
+USR-033,Xavier,Hayes,1977-01-20,400 S Euclid Ave,Anaheim,CA,92802,(951) 456-8903,,xavierhayes32,Active,25,63.4,Electronics,2022-01-09
+USR-034,Freya,Myers,1991-06-04,2500 W Ball Rd,Anaheim,CA,92804,(909) 567-9014,fmyers@webmail.net,freyamyers33,Active,32,7.1,Apparel,2022-05-18
+USR-035,Rowan,Ford,11/16/1980,1100 S Beach Blvd,Anaheim,CA,92804,(760) 678-0125,rowanf@email.com,rowanford34,Inactive,39,10.8,Home & Garden,2022-09-30
+USR-036,THALIA,HAMILTON,1988-04-29,700 W Cerritos Ave,Anaheim,CA,92805,(951) 789-1236,thalia_hamilton@companymail.com,thaliahamilton35,Suspended,46,14.5,Beauty,2023-02-07
+USR-037,Cyrus,Graham,1972-09-13,1800 E South St,Anaheim,CA,92805,909.890.2347,cyrus.graham@gmail.com,cyrusgraham36,Active,53,18.2,Sports,2023-06-15
+USR-038,Delia,Sullivan,1997-02-26,300 N Anaheim Blvd,Anaheim,CA,92805,(760) 901-3458,dsullivan@yahoo.com,deliasullivan37,Active,60,21.9,Grocery,2023-10-28
+USR-039,Emmett,Wallace,1984-07-10,2200 W La Palma Ave,Anaheim,CA,92801,(951) 012-4569,emmettw@hotmail.com,emmettwallace38,Active,67,25.6,Toys,2024-01-05
+USR-040,Iris,Woods,12/23/1990,1000 E La Palma Ave,Anaheim,CA,92806,(909) 123-5670,iris_woods@outlook.com,iriswoods39,Active,74,29.3,Automotive,2024-04-20
+USR-041,PHOEBE,COLE,1976-05-07,500 N Euclid St,Anaheim,CA,92801,(760) 234-6781,phoebe.cole@icloud.com,phoebecole40,Inactive,81,33.0,Electronics,2021-03-14
+USR-042,Declan,West,1993-10-20,1400 W Crescent Ave,Anaheim,CA,92801,951.345.7892,dwest@me.com,declanwest41,Suspended,88,36.7,Apparel,2021-07-22
+USR-043,Serena,Jordan,1982-03-02,800 N East St,Anaheim,CA,92805,(909) 456-8903,,serenajordan42,Active,95,40.4,Home & Garden,2022-01-09
+USR-044,Rupert,Owens,1965-08-15,2800 W Lincoln Ave,Anaheim,CA,92801,(760) 567-9014,rupert_owens@email.com,rupertowens43,Active,102,44.1,Beauty,2022-05-18
+USR-045,Valentina,Reynolds,01/28/1998,600 S Magnolia Ave,Anaheim,CA,92804,(951) 678-0125,valentina.reynolds@companymail.com,valentinareynolds44,Active,109,47.8,Sports,2022-09-30
+USR-046,BARNABY,FISHER,1979-06-11,1700 E Ball Rd,Anaheim,CA,92805,(909) 789-1236,bfisher@gmail.com,barnabyfisher45,Active,116,51.5,Grocery,2023-02-07
+USR-047,Ramona,Ellis,1986-11-24,400 W Cypress St,Anaheim,CA,92805,760.890.2347,ramonae@yahoo.com,ramonaellis46,Inactive,123,55.2,Toys,2023-06-15
+USR-048,Leopold,Harrison,1973-04-08,1200 N Anaheim Blvd,Anaheim,CA,92801,(951) 901-3458,leopold_harrison@hotmail.com,leopoldharrison47,Suspended,130,58.9,Automotive,2023-10-28
+USR-049,Cordelia,Gibson,1994-09-21,900 S Euclid Ave,Anaheim,CA,92802,(909) 012-4569,cordelia.gibson@outlook.com,cordeliagibson48,Active,137,62.6,Electronics,2024-01-05
+USR-050,Basil,Mendoza,02/03/1967,2100 E Lincoln Ave,Anaheim,CA,92806,(760) 123-5670,bmendoza@icloud.com,basilmendoza49,Active,144,6.3,Apparel,2024-04-20
+USR-051,ISADORA,ARMSTRONG,1991-07-17,700 W Vermont Ave,Anaheim,CA,92805,(951) 234-6781,isadoraa@me.com,isadoraarmstrong50,Active,151,10.0,Home & Garden,2021-03-14
+USR-052,Theron,Stone,1985-12-30,1500 N Harbor Blvd,Anaheim,CA,92801,909.345.7892,theron_stone@webmail.net,theronstone51,Active,158,13.7,Beauty,2021-07-22
+USR-053,Calliope,Garrett,1977-05-13,300 S Harbor Blvd,Anaheim,CA,92805,(760) 456-8904,,calliopegarrett52,Inactive,165,17.4,Sports,2022-01-09
+USR-054,Edmund,Newman,1989-10-26,1100 W Vermont Ave,Anaheim,CA,92805,(951) 567-9015,enewman@companymail.com,edmundnewman53,Suspended,172,21.1,Grocery,2022-05-18
+USR-055,Lavinia,Pierce,03/09/1996,2600 E La Palma Ave,Anaheim,CA,92806,(909) 678-0126,laviniap@gmail.com,laviniapierce54,Active,179,24.8,Toys,2022-09-30
+USR-056,PERCIVAL,BARNES,1971-08-23,800 W Orange Ave,Anaheim,CA,92868,(760) 789-1237,percival_barnes@yahoo.com,percivalbarnes55,Active,186,28.5,Automotive,2023-02-07
+USR-057,Seraphina,Long,1988-01-05,1900 S Harbor Blvd,Anaheim,CA,92802,951.890.2348,seraphina.long@hotmail.com,seraphinalong56,Active,193,32.2,Electronics,2023-06-15
+USR-058,Leander,Patterson,1994-06-19,500 W Orangewood Ave,Anaheim,CA,92802,(909) 901-3459,lpatterson@outlook.com,leanderpatterson57,Active,200,35.9,Apparel,2023-10-28
+USR-059,Araminta,Hughes,1983-11-01,1300 E Orangewood Ave,Anaheim,CA,92805,(760) 012-4570,aramintah@icloud.com,aramintahughes58,Inactive,7,39.6,Home & Garden,2024-01-05
+USR-060,Griffith,Ramirez,04/14/1975,700 S Anaheim Blvd,Anaheim,CA,92805,(951) 123-5671,griffith_ramirez@me.com,griffithramirez59,Suspended,14,43.3,Beauty,2024-04-20
+USR-061,XIOMARA,JENKINS,1992-09-28,2000 W Anaheim St,Anaheim,CA,92801,(909) 234-6782,xiomara.jenkins@webmail.net,xiomarajenkins60,Active,21,47.0,Sports,2021-03-14
+USR-062,Rutherford,Perry,1980-02-10,400 N Lemon St,Anaheim,CA,92805,760.345.7893,rperry@email.com,rutherfordperry61,Active,28,50.7,Grocery,2021-07-22
+USR-063,Sophronia,Powell,1997-07-24,1600 E Anaheim St,Anaheim,CA,92805,(951) 456-8904,,sophroniapowell62,Active,35,54.4,Toys,2022-01-09
+USR-064,Alistair,Long,1968-12-07,900 W Cerritos Ave,Anaheim,CA,92805,(909) 567-9015,alistair_long@gmail.com,alistairlong63,Active,42,58.1,Automotive,2022-05-18
+USR-065,Millicent,Patterson,05/20/1985,1200 N Lemon St,Anaheim,CA,92805,(760) 678-0126,millicent.patterson@yahoo.com,millicentpatterson64,Inactive,49,61.8,Electronics,2022-09-30
+USR-066,THADDEUS,HUGHES,1993-10-02,2400 E Orangethorpe Ave,Anaheim,CA,92806,(951) 789-1237,thughes@hotmail.com,thaddeushughes65,Suspended,56,5.5,Apparel,2023-02-07
+USR-067,Wilhelmina,Jenkins,1979-03-16,600 W La Palma Ave,Anaheim,CA,92801,909.890.2348,wilhelminaj@outlook.com,wilhelminajenkins66,Active,63,9.2,Home & Garden,2023-06-15
+USR-068,Cornelius,Perry,1986-08-29,1800 S Euclid Ave,Anaheim,CA,92802,(760) 901-3459,cornelius_perry@icloud.com,corneliusperry67,Active,70,12.9,Beauty,2023-10-28
+USR-069,Araminta,Powell,1972-01-11,300 E Anaheim Blvd,Anaheim,CA,92805,(951) 012-4570,araminta.powell@me.com,aramintapowell68,Active,77,16.6,Sports,2024-01-05
+USR-070,Ptolemy,Long,06/24/1990,1500 W Cypress St,Anaheim,CA,92801,(909) 123-5671,plong@webmail.net,ptolemylong69,Active,84,20.3,Grocery,2024-04-20
+USR-071,CLEMENTINE,PATTERSON,1983-11-07,800 E Vermont Ave,Anaheim,CA,92802,(760) 234-6782,clementinep@email.com,clementinepatterson70,Inactive,91,24.0,Toys,2021-03-14
+USR-072,Oberon,Hughes,1976-04-20,2200 N Magnolia Ave,Anaheim,CA,92801,951.345.6789,oberon_hughes@companymail.com,oberonhughes71,Suspended,98,27.7,Automotive,2021-07-22
+USR-073,Zinnia,Jenkins,1994-09-03,400 S Lemon St,Anaheim,CA,92805,(951) 723-4561,,zinniajenkins72,Active,105,31.4,Electronics,2022-01-09
+USR-074,Algernon,Perry,1981-02-15,1100 E Cypress St,Anaheim,CA,92805,(951) 876-5432,aperry@yahoo.com,algernonperry73,Active,112,35.1,Apparel,2022-05-18
+USR-075,Peregrine,Powell,07/29/1988,700 W Orange Ave,Anaheim,CA,92868,(760) 555-1234,peregrinep@hotmail.com,peregrinepowell74,Active,119,38.8,Home & Garden,2022-09-30
+USR-076,LAVENDER,LONG,1965-12-11,1900 N Euclid Ave,Anaheim,CA,92801,(909) 888-7766,lavender_long@outlook.com,lavenderlong75,Active,126,42.5,Beauty,2023-02-07
+USR-077,Thyrza,Patterson,1992-05-25,500 E Orange Ave,Anaheim,CA,92868,909.765.4321,thyrza.patterson@icloud.com,thyrzapatterson76,Inactive,133,46.2,Sports,2023-06-15
+USR-078,Crispin,Hughes,1977-10-08,1300 W Orange Ave,Anaheim,CA,92868,(909) 654-3210,chughes@me.com,crispinhughes77,Suspended,140,49.9,Grocery,2023-10-28
+USR-079,Venetia,Jenkins,1984-03-21,2500 N Harbor Blvd,Anaheim,CA,92801,(909) 543-2109,venetiaj@webmail.net,venetiajenkins78,Active,147,53.6,Toys,2024-01-05
+USR-080,Lysander,Perry,08/04/1996,600 E Cypress St,Anaheim,CA,92805,(760) 432-1098,lysander_perry@email.com,lysanderperry79,Active,154,57.3,Automotive,2024-04-20
+USR-081,GRISELDA,POWELL,1973-01-17,1700 W Orange Ave,Anaheim,CA,92868,(760) 321-0987,griselda.powell@companymail.com,griseldapowell80,Active,161,61.0,Electronics,2021-03-14
+USR-082,Algernon,Long,1989-06-30,400 E Orange Ave,Anaheim,CA,92868,951.234.5678,along@gmail.com,algernonlong81,Active,168,64.7,Apparel,2021-07-22
+USR-083,Amaranta,Patterson,1980-11-13,1200 N Harbor Blvd,Anaheim,CA,92801,(951) 345-7890,,amarantapatterson82,Inactive,175,8.4,Home & Garden,2022-01-09
+USR-084,Zephyrine,Hughes,1997-04-26,900 E Orange Ave,Anaheim,CA,92868,(909) 456-7891,zephyrine_hughes@hotmail.com,zephyrinehughes83,Suspended,182,12.1,Beauty,2022-05-18
+USR-085,Florentine,Jenkins,09/09/1974,2100 W Orange Ave,Anaheim,CA,92868,(760) 567-8901,florentine.jenkins@outlook.com,florentinejenkins84,Active,189,15.8,Sports,2022-09-30
+USR-086,MERIDIAN,PERRY,1991-02-22,700 N Harbor Blvd,Anaheim,CA,92801,(951) 678-9012,mperry@icloud.com,meridianperry85,Active,196,19.5,Grocery,2023-02-07
+USR-087,Seraphiel,Powell,1986-07-05,1500 E Orange Ave,Anaheim,CA,92868,909.789.0123,seraphielp@me.com,seraphielpowell86,Active,3,23.2,Toys,2023-06-15
+USR-088,Anacreon,Long,1978-12-19,300 W Orange Ave,Anaheim,CA,92868,(760) 890-1234,anacreon_long@webmail.net,anacreonlong87,Active,10,26.9,Automotive,2023-10-28
+USR-089,Tanaquil,Patterson,1995-05-01,1100 N Harbor Blvd,Anaheim,CA,92801,(951) 901-2345,tanaquil.patterson@email.com,tanaquilpatterson88,Inactive,17,30.6,Electronics,2024-01-05
+USR-090,Connor,Hughes B,02/14/1990,500 W Valley Blvd,Alhambra,CA,91801,(909) 012-3456,chughes b@companymail.com,connorhughes b89,Suspended,24,34.3,Apparel,2024-04-20
+USR-091,NADIA,FLORES B,1985-07-29,1200 S Garfield Ave,Alhambra,CA,91801,(760) 123-4567,nadiaf@gmail.com,nadiaflores b90,Active,31,38.0,Home & Garden,2021-03-14
+USR-092,Tristan,Washington B,1978-11-10,800 W Main St,Alhambra,CA,91801,951.234.6789,tristan_washington b@yahoo.com,tristanwashington b91,Active,38,41.7,Beauty,2021-07-22
+USR-093,Yolanda,Butler B,1993-04-23,2100 W Commonwealth Ave,Fullerton,CA,91833,(909) 345-7892,,yolandabutler b92,Active,45,45.4,Sports,2022-01-09
+USR-094,Felix,Simmons B,1981-09-05,1500 N Harbor Blvd,Fullerton,CA,91835,(760) 456-8903,fsimmons b@outlook.com,felixsimmons b93,Active,52,49.1,Grocery,2022-05-18
+USR-095,Roxanne,Foster B,01/18/1996,700 E Chapman Ave,Fullerton,CA,91834,(951) 567-9014,roxannef@icloud.com,roxannefoster b94,Inactive,59,52.8,Toys,2022-09-30
+USR-096,JASPER,GONZALES B,1974-06-02,300 N State College Blvd,Fullerton,CA,92831,(909) 678-0125,jasper_gonzales b@me.com,jaspergonzales b95,Suspended,66,56.5,Automotive,2023-02-07
+USR-097,Celeste,Bryant B,1987-11-14,1900 N Placentia Ave,Fullerton,CA,92831,760.789.1236,celeste.bryant b@webmail.net,celestebryant b96,Active,73,60.2,Electronics,2023-06-15
+USR-098,Orion,Alexander B,1992-04-28,600 W Orangethorpe Ave,Fullerton,CA,92832,(951) 890-2347,oalexander b@email.com,orionalexander b97,Active,80,63.9,Apparel,2023-10-28
+USR-099,Paloma,Russell B,1969-10-11,2000 E Orangethorpe Ave,Anaheim,CA,92806,(909) 901-3458,palomar@companymail.com,palomarussell b98,Active,87,7.6,Home & Garden,2024-01-05
+USR-100,Silas,Griffin B,03/24/1983,900 N Magnolia Ave,Anaheim,CA,92801,(760) 012-4569,silas_griffin b@gmail.com,silasgriffin b99,Active,94,11.3,Beauty,2024-04-20

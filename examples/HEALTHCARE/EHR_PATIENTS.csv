@@ -1,0 +1,101 @@
+patient_id,first_name,last_name,birth_date,street_address,city,state,zip_code,phone,email,mrn,primary_care_physician,insurance_plan,insurance_member_id,blood_type,registration_date
+PAT-001,James,Morrison,1968-03-15,142 Oak St,Riverside,CA,92501,951-345-6789,james.morrison@gmail.com,MRN-10000,Dr. Sarah Chen,Blue Shield PPO,MEM-20000,A+,2020-01-15
+PAT-002,Robert,Sullivan,1975-07-22,2251 Vine Ct,Temecula,CA,92590,9517234561,rsullivan@yahoo.com,MRN-10001,Dr. Michael Patel,Kaiser HMO,MEM-20001,A-,2020-03-22
+PAT-003,Linda,Park,1982-11-08,509 Brentwood Dr,Moreno Valley,CA,92553,951-876-5432,lindap@hotmail.com,MRN-10002,Dr. Laura Gomez,Anthem Blue Cross,MEM-20002,B+,2020-07-04
+PAT-004,Susan,WILLIAMS,1960-04-30,4401 Sierra Vista Blvd,Palm Springs,CA,92264,760-555-1234,susan_williams@outlook.com,MRN-10003,Dr. David Kim,Health Net HMO,MEM-20003,B-,2021-02-11
+PAT-005,Maria,Rodriguez,1978-09-12,445 Brockton Ave,San Bernardino,CA,92411,9098887766,maria.rodriguez@icloud.com,MRN-10004,Dr. Angela Torres,Covered California Silver,MEM-20004,O+,2021-05-30
+PAT-006,Christopher,Lee,02/17/1985,3301 Haven Ave,Rancho Cucamonga,CA,91730,909-765-4321,clee@me.com,MRN-10005,Dr. Robert Nguyen,Medi-Cal,MEM-20005,O-,2021-09-18
+PAT-007,Jennifer,Williams,1990-06-25,728 Citrus Ave,Fontana,CA,92335,909-654-3210,jenniferw@webmail.net,MRN-10006,Dr. Patricia Walsh,Cigna PPO,MEM-20006,AB+,2022-01-07
+PAT-008,Thomas,KIM,1972-12-03,512 Orange Street,Redlands,CA,92373,909-543-2109,thomas_kim@email.com,MRN-10007,Dr. James Okafor,United Health PPO,MEM-20007,AB-,2022-04-25
+PAT-009,Kevin,Johnson,1988-08-19,2250 Roy Rogers Dr,Victorville,CA,92392,7604321098,kevin.johnson@companymail.com,MRN-10008,Dr. Susan Martell,Aetna HMO,MEM-20008,A+,2022-08-13
+PAT-010,Patricia,Davis,1965-04-11,831 Magnolia Ave,Ontario,CA,91762,760-321-0987,pdavis@gmail.com,MRN-10009,Dr. Christopher Lee,Molina Healthcare,MEM-20009,A-,2023-01-02
+PAT-011,Michael,Chen,07/30/1980,1402 Foothill Blvd,Upland,CA,91786,951-234-5678,michaelc@yahoo.com,MRN-10010,Dr. Sarah Chen,Blue Shield PPO,MEM-20010,B+,2023-06-20
+PAT-012,Angela,Martinez,1973-01-19,2200 Highland Ave,San Bernardino,CA,92405,9513457890,angela_martinez@hotmail.com,MRN-10011,Dr. Michael Patel,Kaiser HMO,MEM-20011,B-,2023-11-08
+PAT-013,David,WILSON,1969-08-25,445 Arrow Hwy,Montclair,CA,91763,909-456-7891,david.wilson@outlook.com,MRN-10012,Dr. Laura Gomez,Anthem Blue Cross,MEM-20012,O+,2024-01-30
+PAT-014,Karen,Thompson,1983-05-14,7801 Haven Ave,Rancho Cucamonga,CA,91730,760-567-8901,kthompson@icloud.com,MRN-10013,Dr. David Kim,Health Net HMO,MEM-20013,O-,2024-05-17
+PAT-015,Steven,Brown,1991-11-02,1550 Kendall Dr,San Bernardino,CA,92407,951-678-9012,stevenb@me.com,MRN-10014,Dr. Angela Torres,Covered California Silver,MEM-20014,AB+,2024-09-05
+PAT-016,Nancy,Garcia,09/28/1957,2400 E Washington St,Colton,CA,92324,909-789-0123,nancy_garcia@webmail.net,MRN-10015,Dr. Robert Nguyen,Medi-Cal,MEM-20015,AB-,2020-01-15
+PAT-017,Mark,Anderson,1976-03-07,500 Citrus Ave,Redlands,CA,92373,7608901234,mark.anderson@email.com,MRN-10016,Dr. Patricia Walsh,Cigna PPO,MEM-20016,A+,2020-03-22
+PAT-018,Lisa,WHITE,1984-06-16,777 W Foothill Blvd,Rialto,CA,92376,951-901-2345,lwhite@companymail.com,MRN-10017,Dr. James Okafor,United Health PPO,MEM-20017,A-,2020-07-04
+PAT-019,Daniel,Harris,1979-12-22,3900 Inland Empire Blvd,Ontario,CA,91764,909-012-3456,danielh@gmail.com,MRN-10018,Dr. Susan Martell,Aetna HMO,MEM-20018,B+,2021-02-11
+PAT-020,Sandra,Clark,1962-02-05,1200 W Colton Ave,Redlands,CA,92374,760-123-4567,sandra_clark@yahoo.com,MRN-10019,Dr. Christopher Lee,Molina Healthcare,MEM-20019,B-,2021-05-30
+PAT-021,Paul,Lewis,10/10/1987,4580 Ontario Mills Pkwy,Ontario,CA,91764,951-234-6789,paul.lewis@hotmail.com,MRN-10020,Dr. Sarah Chen,Blue Shield PPO,MEM-20020,O+,2021-09-18
+PAT-022,Deborah,Robinson,1971-08-14,500 E E St,Ontario,CA,91764,9093457892,drobinson@outlook.com,MRN-10021,Dr. Michael Patel,Kaiser HMO,MEM-20021,O-,2022-01-07
+PAT-023,Andrew,WALKER,1993-04-29,3201 E Guasti Rd,Ontario,CA,91761,760-456-8903,andreww@icloud.com,MRN-10022,Dr. Laura Gomez,Anthem Blue Cross,MEM-20022,AB+,2022-04-25
+PAT-024,Sharon,Hall,1966-07-18,1550 S Grove Ave,Ontario,CA,91761,951-567-9014,sharon_hall@me.com,MRN-10023,Dr. David Kim,Health Net HMO,MEM-20023,AB-,2022-08-13
+PAT-025,Richard,Allen,1958-11-30,400 N Vineyard Ave,Ontario,CA,91764,909-678-0125,richard.allen@webmail.net,MRN-10024,Dr. Angela Torres,Covered California Silver,MEM-20024,A+,2023-01-02
+PAT-026,Melissa,Young,03/24/1986,2000 Convention Center Way,Ontario,CA,91764,760-789-1236,myoung@email.com,MRN-10025,Dr. Robert Nguyen,Medi-Cal,MEM-20025,A-,2023-06-20
+PAT-027,Joseph,King,1974-09-05,777 Convention Way,Anaheim,CA,92802,9518902347,josephk@companymail.com,MRN-10026,Dr. Patricia Walsh,Cigna PPO,MEM-20026,B+,2023-11-08
+PAT-028,Dorothy,WRIGHT,1963-01-15,1313 Disneyland Dr,Anaheim,CA,92802,909-901-3458,dorothy_wright@gmail.com,MRN-10027,Dr. James Okafor,United Health PPO,MEM-20027,B-,2024-01-30
+PAT-029,Charles,Scott,1981-07-04,2000 E Katella Ave,Anaheim,CA,92806,760-012-4569,charles.scott@yahoo.com,MRN-10028,Dr. Susan Martell,Aetna HMO,MEM-20028,O+,2024-05-17
+PAT-030,Barbara,Adams,1970-05-20,1600 W Commonwealth Ave,Fullerton,CA,92833,951-123-5670,badams@hotmail.com,MRN-10029,Dr. Christopher Lee,Molina Healthcare,MEM-20029,O-,2024-09-05
+PAT-031,Ethan,Nguyen,03/12/1995,880 W Base Line Rd,Rialto,CA,92376,909-234-6781,ethann@outlook.com,MRN-10030,Dr. Sarah Chen,Blue Shield PPO,MEM-20030,AB+,2020-01-15
+PAT-032,Olivia,Torres,1989-11-28,1234 E Foothill Blvd,Upland,CA,91786,7603457892,olivia_torres@icloud.com,MRN-10031,Dr. Michael Patel,Kaiser HMO,MEM-20031,AB-,2020-03-22
+PAT-033,Liam,PATEL,1997-06-04,500 N Mountain Ave,Upland,CA,91786,951-456-8903,liam.patel@me.com,MRN-10032,Dr. Laura Gomez,Anthem Blue Cross,MEM-20032,A+,2020-07-04
+PAT-034,Emma,Jackson,1986-09-17,2100 S Vineyard Ave,Ontario,CA,91761,909-567-9014,ejackson@webmail.net,MRN-10033,Dr. David Kim,Health Net HMO,MEM-20033,A-,2021-02-11
+PAT-035,Noah,Hernandez,1992-01-30,400 E Holt Blvd,Ontario,CA,91761,760-678-0125,noahh@email.com,MRN-10034,Dr. Angela Torres,Covered California Silver,MEM-20034,B+,2021-05-30
+PAT-036,Ava,Moore,07/21/1975,600 W Foothill Blvd,Pomona,CA,91767,951-789-1236,ava_moore@companymail.com,MRN-10035,Dr. Robert Nguyen,Medi-Cal,MEM-20035,B-,2021-09-18
+PAT-037,William,Taylor,1983-04-08,1000 E Mission Blvd,Pomona,CA,91766,9098902347,william.taylor@gmail.com,MRN-10036,Dr. Patricia Walsh,Cigna PPO,MEM-20036,O+,2022-01-07
+PAT-038,Sophia,THOMAS,1990-10-15,2500 S Garey Ave,Pomona,CA,91766,760-901-3458,sthomas@yahoo.com,MRN-10037,Dr. James Okafor,United Health PPO,MEM-20037,O-,2022-04-25
+PAT-039,James,Jackson,1967-02-28,350 N Garey Ave,Pomona,CA,91767,951-012-4569,jamesj@hotmail.com,MRN-10038,Dr. Susan Martell,Aetna HMO,MEM-20038,AB+,2022-08-13
+PAT-040,Isabella,White,1994-08-11,1800 W Temple Ave,Pomona,CA,91768,909-123-5670,isabella_white@outlook.com,MRN-10039,Dr. Christopher Lee,Molina Healthcare,MEM-20039,AB-,2023-01-02
+PAT-041,Benjamin,Harris,05/19/1978,2200 N Towne Ave,Pomona,CA,91767,760-234-6781,benjamin.harris@icloud.com,MRN-10040,Dr. Sarah Chen,Blue Shield PPO,MEM-20040,A+,2023-06-20
+PAT-042,Mia,Martin,1988-12-01,400 S Garey Ave,Pomona,CA,91766,9513457892,mmartin@me.com,MRN-10041,Dr. Michael Patel,Kaiser HMO,MEM-20041,A-,2023-11-08
+PAT-043,Elijah,GARCIA,1996-03-25,900 W Holt Ave,Pomona,CA,91768,909-456-8903,elijahg@webmail.net,MRN-10042,Dr. Laura Gomez,Anthem Blue Cross,MEM-20042,B+,2024-01-30
+PAT-044,Charlotte,Martinez,1972-09-14,1200 E Arrow Hwy,La Verne,CA,91750,760-567-9014,charlotte_martinez@email.com,MRN-10043,Dr. David Kim,Health Net HMO,MEM-20043,B-,2024-05-17
+PAT-045,Oliver,Robinson,1985-06-07,2000 Foothill Blvd,La Verne,CA,91750,951-678-0125,oliver.robinson@companymail.com,MRN-10044,Dr. Angela Torres,Covered California Silver,MEM-20044,O+,2024-09-05
+PAT-046,Amelia,Clark,11/23/1991,1500 Bonita Ave,La Verne,CA,91750,909-789-1236,aclark@gmail.com,MRN-10045,Dr. Robert Nguyen,Medi-Cal,MEM-20045,O-,2020-01-15
+PAT-047,James,Rodriguez,1977-04-16,800 N San Dimas Ave,San Dimas,CA,91773,7608902347,jamesr@yahoo.com,MRN-10046,Dr. Patricia Walsh,Cigna PPO,MEM-20046,AB+,2020-03-22
+PAT-048,Harper,LEWIS,1993-08-30,1100 W Arrow Hwy,San Dimas,CA,91773,951-901-3458,harper_lewis@hotmail.com,MRN-10047,Dr. James Okafor,United Health PPO,MEM-20047,AB-,2020-07-04
+PAT-049,Evelyn,Lee,1969-01-12,200 N Walnut Ave,San Dimas,CA,91773,909-012-4569,evelyn.lee@outlook.com,MRN-10048,Dr. Susan Martell,Aetna HMO,MEM-20048,A+,2021-02-11
+PAT-050,Alexander,Walker,1982-07-05,1600 E Route 66,Glendora,CA,91740,760-123-5670,awalker@icloud.com,MRN-10049,Dr. Christopher Lee,Molina Healthcare,MEM-20049,A-,2021-05-30
+PAT-051,Abigail,Hall,02/18/1998,500 S Glendora Ave,Glendora,CA,91740,951-234-6781,abigailh@me.com,MRN-10050,Dr. Sarah Chen,Blue Shield PPO,MEM-20050,B+,2021-09-18
+PAT-052,Michael,Allen,1974-10-27,1400 E Alosta Ave,Glendora,CA,91741,9093457892,michael_allen@webmail.net,MRN-10051,Dr. Michael Patel,Kaiser HMO,MEM-20051,B-,2022-01-07
+PAT-053,Emily,YOUNG,1987-05-09,900 W Citrus Ave,Azusa,CA,91702,760-456-8904,emily.young@email.com,MRN-10052,Dr. Laura Gomez,Anthem Blue Cross,MEM-20052,O+,2022-04-25
+PAT-054,Daniel,King,1995-12-14,200 N Todd Ave,Azusa,CA,91702,951-567-9015,dking@companymail.com,MRN-10053,Dr. David Kim,Health Net HMO,MEM-20053,O-,2022-08-13
+PAT-055,Matthew,Wright,1980-03-21,1000 W Foothill Blvd,Azusa,CA,91702,909-678-0126,mattheww@gmail.com,MRN-10054,Dr. Angela Torres,Covered California Silver,MEM-20054,AB+,2023-01-02
+PAT-056,Ella,Scott,1992-09-03,1800 E Arrow Hwy,Irwindale,CA,91702,760-789-1237,ella_scott@yahoo.com,MRN-10055,Dr. Robert Nguyen,Medi-Cal,MEM-20055,AB-,2023-06-20
+PAT-057,Aiden,Adams,1976-06-16,2400 Vineyard Ave,Ontario,CA,91761,9518902348,aiden.adams@hotmail.com,MRN-10056,Dr. Patricia Walsh,Cigna PPO,MEM-20056,A+,2023-11-08
+PAT-058,Grace,NELSON,1989-01-29,700 S Mountain Ave,Ontario,CA,91762,909-901-3459,gnelson@outlook.com,MRN-10057,Dr. James Okafor,United Health PPO,MEM-20057,A-,2024-01-30
+PAT-059,Logan,Carter,1994-04-12,1500 E 4th St,Ontario,CA,91764,760-012-4570,loganc@icloud.com,MRN-10058,Dr. Susan Martell,Aetna HMO,MEM-20058,B+,2024-05-17
+PAT-060,Zoey,Mitchell,1971-11-08,2800 E Inland Empire Blvd,Ontario,CA,91764,951-123-5671,zoey_mitchell@me.com,MRN-10059,Dr. Christopher Lee,Molina Healthcare,MEM-20059,B-,2024-09-05
+PAT-061,Lucas,Perez,1983-08-25,400 N Haven Ave,Ontario,CA,91764,909-234-6782,lucas.perez@webmail.net,MRN-10060,Dr. Sarah Chen,Blue Shield PPO,MEM-20060,O+,2020-01-15
+PAT-062,Lily,Roberts,1990-02-11,1100 E Holt Blvd,Ontario,CA,91761,7603457893,lroberts@email.com,MRN-10061,Dr. Michael Patel,Kaiser HMO,MEM-20061,O-,2020-03-22
+PAT-063,Mason,TURNER,1978-07-04,600 S Euclid Ave,Ontario,CA,91762,951-456-8904,masont@companymail.com,MRN-10062,Dr. Laura Gomez,Anthem Blue Cross,MEM-20062,AB+,2020-07-04
+PAT-064,Chloe,Phillips,1996-10-17,2000 E Riverside Dr,Ontario,CA,91761,909-567-9015,chloe_phillips@gmail.com,MRN-10063,Dr. David Kim,Health Net HMO,MEM-20063,AB-,2021-02-11
+PAT-065,Ethan,Campbell,1985-03-30,1300 W D St,Ontario,CA,91762,760-678-0126,ethan.campbell@yahoo.com,MRN-10064,Dr. Angela Torres,Covered California Silver,MEM-20064,A+,2021-05-30
+PAT-066,Penelope,Parker,1973-12-13,500 N Euclid Ave,Ontario,CA,91762,951-789-1237,pparker@hotmail.com,MRN-10065,Dr. Robert Nguyen,Medi-Cal,MEM-20065,A-,2021-09-18
+PAT-067,Sebastian,Evans,1988-05-26,900 E Holt Blvd,Ontario,CA,91761,9098902348,sebastiane@outlook.com,MRN-10066,Dr. Patricia Walsh,Cigna PPO,MEM-20066,B+,2022-01-07
+PAT-068,Riley,EDWARDS,1992-01-08,1700 W Holt Blvd,Ontario,CA,91762,760-901-3459,riley_edwards@icloud.com,MRN-10067,Dr. James Okafor,United Health PPO,MEM-20067,B-,2022-04-25
+PAT-069,Jack,Collins,1979-09-21,300 S Mountain Ave,Ontario,CA,91762,951-012-4570,jack.collins@me.com,MRN-10068,Dr. Susan Martell,Aetna HMO,MEM-20068,O+,2022-08-13
+PAT-070,Aurora,Stewart,1997-06-03,2200 E G St,Ontario,CA,91764,909-123-5671,astewart@webmail.net,MRN-10069,Dr. Christopher Lee,Molina Healthcare,MEM-20069,O-,2023-01-02
+PAT-071,Owen,Sanchez,1984-02-15,800 N Milliken Ave,Ontario,CA,91764,760-234-6782,owens@email.com,MRN-10070,Dr. Sarah Chen,Blue Shield PPO,MEM-20070,AB+,2023-06-20
+PAT-072,Bella,Morris,1991-07-28,1400 E Millennium Ct,Ontario,CA,91764,9513456789,bella_morris@companymail.com,MRN-10071,Dr. Michael Patel,Kaiser HMO,MEM-20071,AB-,2023-11-08
+PAT-073,Wyatt,ROGERS,1976-04-11,600 N Milliken Ave,Ontario,CA,91764,951-723-4561,wyatt.rogers@gmail.com,MRN-10072,Dr. Laura Gomez,Anthem Blue Cross,MEM-20072,A+,2024-01-30
+PAT-074,Stella,Reed,1993-11-24,2600 E Airport Dr,Ontario,CA,91761,951-876-5432,sreed@yahoo.com,MRN-10073,Dr. David Kim,Health Net HMO,MEM-20073,A-,2024-05-17
+PAT-075,Elias,Cook,1980-08-07,400 N Haven Ave,Ontario,CA,91764,760-555-1234,eliasc@hotmail.com,MRN-10074,Dr. Angela Torres,Covered California Silver,MEM-20074,B+,2024-09-05
+PAT-076,Victoria,Morgan,1987-03-20,1000 N Haven Ave,Ontario,CA,91764,909-888-7766,victoria_morgan@outlook.com,MRN-10075,Dr. Robert Nguyen,Medi-Cal,MEM-20075,B-,2020-01-15
+PAT-077,Isaac,Bell,1995-10-02,700 E G St,Ontario,CA,91764,9097654321,isaac.bell@icloud.com,MRN-10076,Dr. Patricia Walsh,Cigna PPO,MEM-20076,O+,2020-03-22
+PAT-078,Nora,Murphy,1968-06-15,1800 N Milliken Ave,Ontario,CA,91764,909-654-3210,nmurphy@me.com,MRN-10077,Dr. James Okafor,United Health PPO,MEM-20077,O-,2020-07-04
+PAT-079,Hudson,Bailey,1982-01-28,2100 E 4th St,Ontario,CA,91764,909-543-2109,hudsonb@webmail.net,MRN-10078,Dr. Susan Martell,Aetna HMO,MEM-20078,AB+,2021-02-11
+PAT-080,Leah,Rivera,1990-09-10,500 W G St,Ontario,CA,91762,760-432-1098,leah_rivera@email.com,MRN-10079,Dr. Christopher Lee,Molina Healthcare,MEM-20079,AB-,2021-05-30
+PAT-081,Grayson,Cooper,1977-04-23,1200 E B St,Ontario,CA,91762,760-321-0987,grayson.cooper@companymail.com,MRN-10080,Dr. Sarah Chen,Blue Shield PPO,MEM-20080,A+,2021-09-18
+PAT-082,Hannah,Richardson,1994-12-05,600 W B St,Ontario,CA,91762,9512345678,hrichardson@gmail.com,MRN-10081,Dr. Michael Patel,Kaiser HMO,MEM-20081,A-,2022-01-07
+PAT-083,Julian,Cox,1986-07-19,900 N Vine Ave,Ontario,CA,91764,951-345-7890,julianc@yahoo.com,MRN-10082,Dr. Laura Gomez,Anthem Blue Cross,MEM-20082,B+,2022-04-25
+PAT-084,Zoey,Howard,1973-02-01,1500 E Airport Dr,Ontario,CA,91761,909-456-7891,zoey_howard@hotmail.com,MRN-10083,Dr. David Kim,Health Net HMO,MEM-20083,B-,2022-08-13
+PAT-085,Levi,Ward,1989-09-14,400 N Turner Ave,Ontario,CA,91761,760-567-8901,levi.ward@outlook.com,MRN-10084,Dr. Angela Torres,Covered California Silver,MEM-20084,O+,2023-01-02
+PAT-086,Aria,Torres,1996-04-27,2000 W Holt Blvd,Ontario,CA,91762,951-678-9012,atorres@icloud.com,MRN-10085,Dr. Robert Nguyen,Medi-Cal,MEM-20085,O-,2023-06-20
+PAT-087,Nathan,Peterson,1981-11-10,700 W D St,Ontario,CA,91762,9097890123,nathanp@me.com,MRN-10086,Dr. Patricia Walsh,Cigna PPO,MEM-20086,AB+,2023-11-08
+PAT-088,Scarlett,Gray,1992-06-23,1300 N Euclid Ave,Ontario,CA,91762,760-890-1234,scarlett_gray@webmail.net,MRN-10087,Dr. James Okafor,United Health PPO,MEM-20087,AB-,2024-01-30
+PAT-089,Gabriel,Ramirez,1975-01-05,800 W F St,Ontario,CA,91762,951-901-2345,gabriel.ramirez@email.com,MRN-10088,Dr. Susan Martell,Aetna HMO,MEM-20088,A+,2024-05-17
+PAT-090,Lucy,James,1988-08-18,1600 N Turner Ave,Ontario,CA,91761,909-012-3456,ljames@companymail.com,MRN-10089,Dr. Christopher Lee,Molina Healthcare,MEM-20089,A-,2024-09-05
+PAT-091,Anthony,Watson,1997-03-31,400 E Emporia St,Ontario,CA,91761,760-123-4567,anthonyw@gmail.com,MRN-10090,Dr. Sarah Chen,Blue Shield PPO,MEM-20090,B+,2020-01-15
+PAT-092,Eleanor,Brooks,1983-10-14,1100 N Central Ave,Ontario,CA,91762,9512346789,eleanor_brooks@yahoo.com,MRN-10091,Dr. Michael Patel,Kaiser HMO,MEM-20091,B-,2020-03-22
+PAT-093,Dylan,Kelly,1991-05-27,2300 W Airport Dr,Ontario,CA,91761,909-345-7892,dylan.kelly@hotmail.com,MRN-10092,Dr. Laura Gomez,Anthem Blue Cross,MEM-20092,O+,2020-07-04
+PAT-094,Paisley,Sanders,1978-12-10,600 N Vineyard Ave,Ontario,CA,91764,760-456-8903,psanders@outlook.com,MRN-10093,Dr. David Kim,Health Net HMO,MEM-20093,O-,2021-02-11
+PAT-095,Christopher,Price,1985-07-23,1400 E Holt Ave,Ontario,CA,91761,951-567-9014,christopherp@icloud.com,MRN-10094,Dr. Angela Torres,Covered California Silver,MEM-20094,AB+,2021-05-30
+PAT-096,Savannah,Bennett,1993-02-05,900 N Sultana Ave,Ontario,CA,91764,909-678-0125,savannah_bennett@me.com,MRN-10095,Dr. Robert Nguyen,Medi-Cal,MEM-20095,AB-,2021-09-18
+PAT-097,Josiah,Wood,1970-09-18,2500 E Riverside Dr,Ontario,CA,91761,760-789-1236,josiah.wood@webmail.net,MRN-10096,Dr. Patricia Walsh,Cigna PPO,MEM-20096,A+,2022-01-07
+PAT-098,Hazel,Barnes,1987-04-01,700 W Emporia St,Ontario,CA,91761,951-890-2347,hbarnes@email.com,MRN-10097,Dr. James Okafor,United Health PPO,MEM-20097,A-,2022-04-25
+PAT-099,Mateo,Ross,1994-11-14,1200 N Sultana Ave,Ontario,CA,91764,909-901-3458,mateor@companymail.com,MRN-10098,Dr. Susan Martell,Aetna HMO,MEM-20098,B+,2022-08-13
+PAT-100,Violet,Henderson,1979-06-27,400 E B St,Ontario,CA,91762,760-012-4569,violet_henderson@gmail.com,MRN-10099,Dr. Christopher Lee,Molina Healthcare,MEM-20099,B-,2023-01-02

@@ -1,0 +1,101 @@
+loyalty_id,first_name,last_name,birth_date,street_address,city,state,zip_code,phone,email,loyalty_tier,lifetime_spend_usd,store_id,preferred_store,last_purchase_date,loyalty_points
+LYL-001,James,Morrison,03/15/1968,142 Oak St,Riverside,CA,92501,951-345-6789,james.morrison@gmail.com,Bronze,50.0,STR-001,Riverside Flagship,11/15/2024,5
+LYL-002,Robert,Sullivan,07/22/1975,2251 Vine Ct,Temecula,CA,92590,951-723-4561,rsullivan@yahoo.com,Silver,177.3,STR-002,Temecula Valley,10/22/2024,17
+LYL-003,Linda,Park,11/08/1982,509 Brentwood Dr,Moreno Valley,CA,92553,9518765432,lindap@hotmail.com,Gold,304.6,STR-003,Ontario Mills,09/08/2024,30
+LYL-004,Susan,WILLIAMS,04/30/1960,4401 Sierra Vista Blvd,Palm Springs,CA,92264,760-555-1234,susan_williams@outlook.com,Platinum,431.9,STR-004,Rancho Cucamonga,08/14/2024,43
+LYL-005,Maria,Rodriguez,09/12/1978,445 Brockton Ave,San Bernardino,CA,92411,909-888-7766,maria.rodriguez@icloud.com,Diamond,559.2,STR-005,Palm Springs,07/30/2024,55
+LYL-006,Christopher,Lee,02/17/1985,3301 Haven Ave,Rancho Cucamonga,CA,91730,9097654321,clee@me.com,Bronze,686.5,STR-006,Fontana West,06/16/2024,68
+LYL-007,Jennifer,Williams,06/25/1990,728 Citrus Ave,Fontana,CA,92335,909-654-3210,jenniferw@webmail.net,Silver,813.8,STR-001,Redlands Center,05/02/2024,81
+LYL-008,Thomas,Kim,12/03/1972,512 Orange Street,Redlands,CA,92373,909-543-2109,thomas_kim@email.com,Gold,941.1,STR-002,Victorville North,04/18/2024,94
+LYL-009,Kevin,JOHNSON,08/19/1988,2250 Roy Rogers Dr,Victorville,CA,92392,760-432-1098,kevin.johnson@companymail.com,Platinum,1068.4,STR-003,Riverside Flagship,03/04/2024,106
+LYL-010,Patricia,Davis,04/11/1965,831 Magnolia Ave,Ontario,CA,91762,7603210987,pdavis@gmail.com,Diamond,1195.7,STR-004,Temecula Valley,02/19/2024,119
+LYL-011,Michael,Chen,1980-07-30,1402 Foothill Blvd,Upland,CA,91786,951-234-5678,michaelc@yahoo.com,Bronze,1323.0,STR-005,Ontario Mills,01/05/2024,132
+LYL-012,Angela,Martinez,01/19/1973,2200 Highland Ave,San Bernardino,CA,92405,951-345-7890,angela_martinez@hotmail.com,Silver,1450.3,STR-006,Rancho Cucamonga,12/21/2023,145
+LYL-013,David,Wilson,08/25/1969,445 Arrow Hwy,Montclair,CA,91763,909-456-7891,david.wilson@outlook.com,Gold,1577.6,STR-001,Palm Springs,11/06/2023,157
+LYL-014,Karen,THOMPSON,05/14/1983,7801 Haven Ave,Rancho Cucamonga,CA,91730,760-567-8901,kthompson@icloud.com,Platinum,1704.9,STR-002,Fontana West,10/23/2023,170
+LYL-015,Steven,Brown,11/02/1991,1550 Kendall Dr,San Bernardino,CA,92407,9516789012,stevenb@me.com,Diamond,1832.2,STR-003,Redlands Center,09/09/2023,183
+LYL-016,Nancy,Garcia,09/28/1957,2400 E Washington St,Colton,CA,92324,909-789-0123,nancy_garcia@webmail.net,Bronze,1959.5,STR-004,Victorville North,11/15/2024,195
+LYL-017,Mark,Anderson,03/07/1976,500 Citrus Ave,Redlands,CA,92373,760-890-1234,mark.anderson@email.com,Silver,2086.8,STR-005,Riverside Flagship,10/22/2024,208
+LYL-018,Lisa,White,06/16/1984,777 W Foothill Blvd,Rialto,CA,92376,951-901-2345,lwhite@companymail.com,Gold,2214.1,STR-006,Temecula Valley,09/08/2024,221
+LYL-019,Daniel,HARRIS,12/22/1979,3900 Inland Empire Blvd,Ontario,CA,91764,909-012-3456,danielh@gmail.com,Platinum,2341.4,STR-001,Ontario Mills,08/14/2024,234
+LYL-020,Sandra,Clark,02/05/1962,1200 W Colton Ave,Redlands,CA,92374,7601234567,sandra_clark@yahoo.com,Diamond,2468.7,STR-002,Rancho Cucamonga,07/30/2024,246
+LYL-021,Paul,Lewis,1987-10-10,4580 Ontario Mills Pkwy,Ontario,CA,91764,951-234-6789,paul.lewis@hotmail.com,Bronze,2596.0,STR-003,Palm Springs,06/16/2024,259
+LYL-022,Deborah,Robinson,08/14/1971,500 E E St,Ontario,CA,91764,909-345-7892,drobinson@outlook.com,Silver,2723.3,STR-004,Fontana West,05/02/2024,272
+LYL-023,Andrew,Walker,04/29/1993,3201 E Guasti Rd,Ontario,CA,91761,760-456-8903,andreww@icloud.com,Gold,2850.6,STR-005,Redlands Center,04/18/2024,285
+LYL-024,Sharon,HALL,07/18/1966,1550 S Grove Ave,Ontario,CA,91761,951-567-9014,sharon_hall@me.com,Platinum,2977.9,STR-006,Victorville North,03/04/2024,297
+LYL-025,Richard,Allen,11/30/1958,400 N Vineyard Ave,Ontario,CA,91764,9096780125,richard.allen@webmail.net,Diamond,3105.2,STR-001,Riverside Flagship,02/19/2024,310
+LYL-026,Connor,Hughes,02/14/1990,500 W Valley Blvd,Alhambra,CA,91801,760-789-1236,chughes@email.com,Bronze,3232.5,STR-002,Temecula Valley,01/05/2024,323
+LYL-027,Nadia,Flores,07/29/1985,1200 S Garfield Ave,Alhambra,CA,91801,951-890-2347,nadiaf@companymail.com,Silver,3359.8,STR-003,Ontario Mills,12/21/2023,335
+LYL-028,Tristan,Washington,11/10/1978,800 W Main St,Alhambra,CA,91801,909-901-3458,tristan_washington@gmail.com,Gold,3487.1,STR-004,Rancho Cucamonga,11/06/2023,348
+LYL-029,Yolanda,BUTLER,04/23/1993,2100 W Commonwealth Ave,Fullerton,CA,91833,760-012-4569,yolanda.butler@yahoo.com,Platinum,3614.4,STR-005,Palm Springs,10/23/2023,361
+LYL-030,Felix,Simmons,09/05/1981,1500 N Harbor Blvd,Fullerton,CA,91835,9511235670,fsimmons@hotmail.com,Diamond,3741.7,STR-006,Fontana West,09/09/2023,374
+LYL-031,Roxanne,Foster,1996-01-18,700 E Chapman Ave,Fullerton,CA,91834,909-234-6781,roxannef@outlook.com,Bronze,3869.0,STR-001,Redlands Center,11/15/2024,386
+LYL-032,Jasper,Gonzales,06/02/1974,300 N State College Blvd,Fullerton,CA,92831,760-345-7892,jasper_gonzales@icloud.com,Silver,3996.3,STR-002,Victorville North,10/22/2024,399
+LYL-033,Celeste,Bryant,11/14/1987,1900 N Placentia Ave,Fullerton,CA,92831,951-456-8903,celeste.bryant@me.com,Gold,4123.6,STR-003,Riverside Flagship,09/08/2024,412
+LYL-034,Orion,ALEXANDER,04/28/1992,600 W Orangethorpe Ave,Fullerton,CA,92832,909-567-9014,oalexander@webmail.net,Platinum,4250.9,STR-004,Temecula Valley,08/14/2024,425
+LYL-035,Paloma,Russell,10/11/1969,2000 E Orangethorpe Ave,Anaheim,CA,92806,7606780125,palomar@email.com,Diamond,4378.2,STR-005,Ontario Mills,07/30/2024,437
+LYL-036,Silas,Griffin,03/24/1983,900 N Magnolia Ave,Anaheim,CA,92801,951-789-1236,silas_griffin@companymail.com,Bronze,4505.5,STR-006,Rancho Cucamonga,06/16/2024,450
+LYL-037,Ingrid,Diaz,08/07/1995,1600 W Lincoln Ave,Anaheim,CA,92801,909-890-2347,ingrid.diaz@gmail.com,Silver,4632.8,STR-001,Palm Springs,05/02/2024,463
+LYL-038,Xavier,Hayes,01/20/1977,400 S Euclid Ave,Anaheim,CA,92802,760-901-3458,xhayes@yahoo.com,Gold,4760.1,STR-002,Fontana West,04/18/2024,476
+LYL-039,Freya,MYERS,06/04/1991,2500 W Ball Rd,Anaheim,CA,92804,951-012-4569,freyam@hotmail.com,Platinum,4887.4,STR-003,Redlands Center,03/04/2024,488
+LYL-040,Rowan,Ford,11/16/1980,1100 S Beach Blvd,Anaheim,CA,92804,9091235670,rowan_ford@outlook.com,Diamond,5014.7,STR-004,Victorville North,02/19/2024,501
+LYL-041,Thalia,Hamilton,1988-04-29,700 W Cerritos Ave,Anaheim,CA,92805,760-234-6781,thalia.hamilton@icloud.com,Bronze,5142.0,STR-005,Riverside Flagship,01/05/2024,514
+LYL-042,Cyrus,Graham,09/13/1972,1800 E South St,Anaheim,CA,92805,951-345-7892,cgraham@me.com,Silver,5269.3,STR-006,Temecula Valley,12/21/2023,526
+LYL-043,Delia,Sullivan,02/26/1997,300 N Anaheim Blvd,Anaheim,CA,92805,909-456-8903,delias@webmail.net,Gold,5396.6,STR-001,Ontario Mills,11/06/2023,539
+LYL-044,Emmett,WALLACE,07/10/1984,2200 W La Palma Ave,Anaheim,CA,92801,760-567-9014,emmett_wallace@email.com,Platinum,5523.9,STR-002,Rancho Cucamonga,10/23/2023,552
+LYL-045,Iris,Woods,12/23/1990,1000 E La Palma Ave,Anaheim,CA,92806,9516780125,iris.woods@companymail.com,Diamond,5651.2,STR-003,Palm Springs,09/09/2023,565
+LYL-046,Phoebe,Cole,05/07/1976,500 N Euclid St,Anaheim,CA,92801,909-789-1236,pcole@gmail.com,Bronze,5778.5,STR-004,Fontana West,11/15/2024,577
+LYL-047,Declan,West,10/20/1993,1400 W Crescent Ave,Anaheim,CA,92801,760-890-2347,declanw@yahoo.com,Silver,5905.8,STR-005,Redlands Center,10/22/2024,590
+LYL-048,Serena,Jordan,03/02/1982,800 N East St,Anaheim,CA,92805,951-901-3458,serena_jordan@hotmail.com,Gold,6033.1,STR-006,Victorville North,09/08/2024,603
+LYL-049,Rupert,OWENS,08/15/1965,2800 W Lincoln Ave,Anaheim,CA,92801,909-012-4569,rupert.owens@outlook.com,Platinum,6160.4,STR-001,Riverside Flagship,08/14/2024,616
+LYL-050,Valentina,Reynolds,01/28/1998,600 S Magnolia Ave,Anaheim,CA,92804,7601235670,vreynolds@icloud.com,Diamond,6287.7,STR-002,Temecula Valley,07/30/2024,628
+LYL-051,Barnaby,Fisher,1979-06-11,1700 E Ball Rd,Anaheim,CA,92805,951-234-6781,barnabyf@me.com,Bronze,6415.0,STR-003,Ontario Mills,06/16/2024,641
+LYL-052,Ramona,Ellis,11/24/1986,400 W Cypress St,Anaheim,CA,92805,909-345-7892,ramona_ellis@webmail.net,Silver,6542.3,STR-004,Rancho Cucamonga,05/02/2024,654
+LYL-053,Leopold,Harrison,04/08/1973,1200 N Anaheim Blvd,Anaheim,CA,92801,760-456-8904,leopold.harrison@email.com,Gold,6669.6,STR-005,Palm Springs,04/18/2024,666
+LYL-054,Cordelia,GIBSON,09/21/1994,900 S Euclid Ave,Anaheim,CA,92802,951-567-9015,cgibson@companymail.com,Platinum,6796.9,STR-006,Fontana West,03/04/2024,679
+LYL-055,Basil,Mendoza,02/03/1967,2100 E Lincoln Ave,Anaheim,CA,92806,9096780126,basilm@gmail.com,Diamond,6924.2,STR-001,Redlands Center,02/19/2024,692
+LYL-056,Isadora,Armstrong,07/17/1991,700 W Vermont Ave,Anaheim,CA,92805,760-789-1237,isadora_armstrong@yahoo.com,Bronze,7051.5,STR-002,Victorville North,01/05/2024,705
+LYL-057,Theron,Stone,12/30/1985,1500 N Harbor Blvd,Anaheim,CA,92801,951-890-2348,theron.stone@hotmail.com,Silver,7178.8,STR-003,Riverside Flagship,12/21/2023,717
+LYL-058,Calliope,Garrett,05/13/1977,300 S Harbor Blvd,Anaheim,CA,92805,909-901-3459,cgarrett@outlook.com,Gold,7306.1,STR-004,Temecula Valley,11/06/2023,730
+LYL-059,Edmund,NEWMAN,10/26/1989,1100 W Vermont Ave,Anaheim,CA,92805,760-012-4570,edmundn@icloud.com,Platinum,7433.4,STR-005,Ontario Mills,10/23/2023,743
+LYL-060,Lavinia,Pierce,03/09/1996,2600 E La Palma Ave,Anaheim,CA,92806,9511235671,lavinia_pierce@me.com,Diamond,7560.7,STR-006,Rancho Cucamonga,09/09/2023,756
+LYL-061,Percival,Barnes,1971-08-23,800 W Orange Ave,Anaheim,CA,92868,909-234-6782,percival.barnes@webmail.net,Bronze,7688.0,STR-001,Palm Springs,11/15/2024,768
+LYL-062,Seraphina,Long,01/05/1988,1900 S Harbor Blvd,Anaheim,CA,92802,760-345-7893,slong@email.com,Silver,7815.3,STR-002,Fontana West,10/22/2024,781
+LYL-063,Leander,Patterson,06/19/1994,500 W Orangewood Ave,Anaheim,CA,92802,951-456-8904,leanderp@companymail.com,Gold,7942.6,STR-003,Redlands Center,09/08/2024,794
+LYL-064,Araminta,HUGHES,11/01/1983,1300 E Orangewood Ave,Anaheim,CA,92805,909-567-9015,araminta_hughes@gmail.com,Platinum,8069.9,STR-004,Victorville North,08/14/2024,806
+LYL-065,Griffith,Ramirez,04/14/1975,700 S Anaheim Blvd,Anaheim,CA,92805,7606780126,griffith.ramirez@yahoo.com,Diamond,8197.2,STR-005,Riverside Flagship,07/30/2024,819
+LYL-066,Xiomara,Jenkins,09/28/1992,2000 W Anaheim St,Anaheim,CA,92801,951-789-1237,xjenkins@hotmail.com,Bronze,8324.5,STR-006,Temecula Valley,06/16/2024,832
+LYL-067,Rutherford,Perry,02/10/1980,400 N Lemon St,Anaheim,CA,92805,909-890-2348,rutherfordp@outlook.com,Silver,8451.8,STR-001,Ontario Mills,05/02/2024,845
+LYL-068,Sophronia,Powell,07/24/1997,1600 E Anaheim St,Anaheim,CA,92805,760-901-3459,sophronia_powell@icloud.com,Gold,8579.1,STR-002,Rancho Cucamonga,04/18/2024,857
+LYL-069,Alistair,LONG,12/07/1968,900 W Cerritos Ave,Anaheim,CA,92805,951-012-4570,alistair.long@me.com,Platinum,8706.4,STR-003,Palm Springs,03/04/2024,870
+LYL-070,Millicent,Patterson,05/20/1985,1200 N Lemon St,Anaheim,CA,92805,9091235671,mpatterson@webmail.net,Diamond,8833.7,STR-004,Fontana West,02/19/2024,883
+LYL-071,Thaddeus,Hughes,1993-10-02,2400 E Orangethorpe Ave,Anaheim,CA,92806,760-234-6782,thaddeush@email.com,Bronze,8961.0,STR-005,Redlands Center,01/05/2024,896
+LYL-072,Wilhelmina,Jenkins,03/16/1979,600 W La Palma Ave,Anaheim,CA,92801,951-345-6789,wilhelmina_jenkins@companymail.com,Silver,9088.3,STR-006,Victorville North,12/21/2023,908
+LYL-073,Cornelius,Perry,08/29/1986,1800 S Euclid Ave,Anaheim,CA,92802,951-723-4561,cornelius.perry@gmail.com,Gold,9215.6,STR-001,Riverside Flagship,11/06/2023,921
+LYL-074,Araminta,POWELL,01/11/1972,300 E Anaheim Blvd,Anaheim,CA,92805,951-876-5432,apowell@yahoo.com,Platinum,9342.9,STR-002,Temecula Valley,10/23/2023,934
+LYL-075,Ptolemy,Long,06/24/1990,1500 W Cypress St,Anaheim,CA,92801,7605551234,ptolemyl@hotmail.com,Diamond,9470.2,STR-003,Ontario Mills,09/09/2023,947
+LYL-076,Clementine,Patterson,11/07/1983,800 E Vermont Ave,Anaheim,CA,92802,909-888-7766,clementine_patterson@outlook.com,Bronze,9597.5,STR-004,Rancho Cucamonga,11/15/2024,959
+LYL-077,Oberon,Hughes,04/20/1976,2200 N Magnolia Ave,Anaheim,CA,92801,909-765-4321,oberon.hughes@icloud.com,Silver,9724.8,STR-005,Palm Springs,10/22/2024,972
+LYL-078,Zinnia,Jenkins,09/03/1994,400 S Lemon St,Anaheim,CA,92805,909-654-3210,zjenkins@me.com,Gold,9852.1,STR-006,Fontana West,09/08/2024,985
+LYL-079,Algernon,Perry,02/15/1981,1100 E Cypress St,Anaheim,CA,92805,909-543-2109,algernonp@webmail.net,Platinum,9979.4,STR-001,Redlands Center,08/14/2024,997
+LYL-080,Peregrine,Powell,07/29/1988,700 W Orange Ave,Anaheim,CA,92868,7604321098,peregrine_powell@email.com,Diamond,10106.7,STR-002,Victorville North,07/30/2024,1010
+LYL-081,Lavender,Long,1965-12-11,1900 N Euclid Ave,Anaheim,CA,92801,760-321-0987,lavender.long@companymail.com,Bronze,10234.0,STR-003,Riverside Flagship,06/16/2024,1023
+LYL-082,Thyrza,Patterson,05/25/1992,500 E Orange Ave,Anaheim,CA,92868,951-234-5678,tpatterson@gmail.com,Silver,10361.3,STR-004,Temecula Valley,05/02/2024,1036
+LYL-083,Crispin,Hughes,10/08/1977,1300 W Orange Ave,Anaheim,CA,92868,951-345-7890,crispinh@yahoo.com,Gold,10488.6,STR-005,Ontario Mills,04/18/2024,1048
+LYL-084,Venetia,Jenkins,03/21/1984,2500 N Harbor Blvd,Anaheim,CA,92801,909-456-7891,venetia_jenkins@hotmail.com,Platinum,10615.9,STR-006,Rancho Cucamonga,03/04/2024,1061
+LYL-085,Lysander,Perry,08/04/1996,600 E Cypress St,Anaheim,CA,92805,7605678901,lysander.perry@outlook.com,Diamond,10743.2,STR-001,Palm Springs,02/19/2024,1074
+LYL-086,Griselda,Powell,01/17/1973,1700 W Orange Ave,Anaheim,CA,92868,951-678-9012,gpowell@icloud.com,Bronze,10870.5,STR-002,Fontana West,01/05/2024,1087
+LYL-087,Algernon,Long,06/30/1989,400 E Orange Ave,Anaheim,CA,92868,909-789-0123,algernonl@me.com,Silver,10997.8,STR-003,Redlands Center,12/21/2023,1099
+LYL-088,Amaranta,Patterson,11/13/1980,1200 N Harbor Blvd,Anaheim,CA,92801,760-890-1234,amaranta_patterson@webmail.net,Gold,11125.1,STR-004,Victorville North,11/06/2023,1112
+LYL-089,Zephyrine,Hughes,04/26/1997,900 E Orange Ave,Anaheim,CA,92868,951-901-2345,zephyrine.hughes@email.com,Platinum,11252.4,STR-005,Riverside Flagship,10/23/2023,1125
+LYL-090,Florentine,Jenkins,09/09/1974,2100 W Orange Ave,Anaheim,CA,92868,9090123456,fjenkins@companymail.com,Diamond,11379.7,STR-006,Temecula Valley,09/09/2023,1137
+LYL-091,Meridian,Perry,1991-02-22,700 N Harbor Blvd,Anaheim,CA,92801,760-123-4567,meridianp@gmail.com,Bronze,11507.0,STR-001,Ontario Mills,11/15/2024,1150
+LYL-092,Seraphiel,Powell,07/05/1986,1500 E Orange Ave,Anaheim,CA,92868,951-234-6789,seraphiel_powell@yahoo.com,Silver,11634.3,STR-002,Rancho Cucamonga,10/22/2024,1163
+LYL-093,Anacreon,Long,12/19/1978,300 W Orange Ave,Anaheim,CA,92868,909-345-7892,anacreon.long@hotmail.com,Gold,11761.6,STR-003,Palm Springs,09/08/2024,1176
+LYL-094,Tanaquil,Patterson,05/01/1995,1100 N Harbor Blvd,Anaheim,CA,92801,760-456-8903,tpatterson@outlook.com,Platinum,11888.9,STR-004,Fontana West,08/14/2024,1188
+LYL-095,Connor,Hughes B,02/14/1990,500 W Valley Blvd,Alhambra,CA,91801,9515679014,connorh@icloud.com,Diamond,12016.2,STR-005,Redlands Center,07/30/2024,1201
+LYL-096,Nadia,Flores B,07/29/1985,1200 S Garfield Ave,Alhambra,CA,91801,909-678-0125,nadia_flores b@me.com,Bronze,12143.5,STR-006,Victorville North,06/16/2024,1214
+LYL-097,Tristan,Washington B,11/10/1978,800 W Main St,Alhambra,CA,91801,760-789-1236,tristan.washington b@webmail.net,Silver,12270.8,STR-001,Riverside Flagship,05/02/2024,1227
+LYL-098,Yolanda,Butler B,04/23/1993,2100 W Commonwealth Ave,Fullerton,CA,91833,951-890-2347,ybutler b@email.com,Gold,12398.1,STR-002,Temecula Valley,04/18/2024,1239
+LYL-099,Felix,Simmons B,09/05/1981,1500 N Harbor Blvd,Fullerton,CA,91835,909-901-3458,felixs@companymail.com,Platinum,12525.4,STR-003,Ontario Mills,03/04/2024,1252
+LYL-100,Roxanne,Foster B,01/18/1996,700 E Chapman Ave,Fullerton,CA,91834,760-012-4569,roxanne_foster b@gmail.com,Diamond,12652.7,STR-004,Rancho Cucamonga,02/19/2024,1265

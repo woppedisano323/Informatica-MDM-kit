@@ -1,0 +1,101 @@
+member_id,first_name,last_name,birth_date,street_address,city,state,zip_code,phone,email,plan_name,plan_type,deductible_usd,copay_usd,network_tier,enrollment_date
+MBR-001,James,Morrison,03/15/1968,142 Oak St,Riverside,CA,92501,(951) 345-6789,james.morrison@gmail.com,BlueShield Total,HMO,500,10,Tier 1,01/01/2022
+MBR-002,Robert,Sullivan,07/22/1975,2251 Vine Ct,Temecula,CA,92590,951.723.4561,rsullivan@yahoo.com,Kaiser Thrive,PPO,1000,15,Tier 2,03/15/2022
+MBR-003,LINDA,PARK,11/08/1982,509 Brentwood Dr,Moreno Valley,CA,92553,(951) 876-5432,lindap@hotmail.com,Anthem Essential,EPO,1500,20,Tier 3,06/01/2022
+MBR-004,Susan,Williams,04/30/1960,4401 Sierra Vista Blvd,Palm Springs,CA,92264,(760) 555-1234,susan_williams@outlook.com,HealthNet Select,HDHP,2000,25,Tier 1,09/01/2022
+MBR-005,Maria,Rodriguez,09/12/1978,445 Brockton Ave,San Bernardino,CA,92411,(909) 888-7766,,CovCA Silver Plus,HMO,2500,30,Tier 2,01/01/2023
+MBR-006,Christopher,Lee,1985-02-17,3301 Haven Ave,Rancho Cucamonga,CA,91730,909.765.4321,clee@me.com,Cigna Choice,PPO,3000,35,Tier 3,03/01/2023
+MBR-007,JENNIFER,WILLIAMS,06/25/1990,728 Citrus Ave,Fontana,CA,92335,(909) 654-3210,jenniferw@webmail.net,United Premier,EPO,3500,40,Tier 1,07/01/2023
+MBR-008,Thomas,Kim,12/03/1972,512 Orange Street,Redlands,CA,92373,(909) 543-2109,thomas_kim@email.com,Aetna Value,HDHP,4000,45,Tier 2,10/01/2023
+MBR-009,Kevin,Johnson,08/19/1988,2250 Roy Rogers Dr,Victorville,CA,92392,(760) 432-1098,kevin.johnson@companymail.com,BlueShield Total,HMO,5000,50,Tier 3,01/01/2024
+MBR-010,Patricia,Davis,04/11/1965,831 Magnolia Ave,Ontario,CA,91762,760.321.0987,,Kaiser Thrive,PPO,6000,10,Tier 1,04/01/2024
+MBR-011,MICHAEL,CHEN,07/30/1980,1402 Foothill Blvd,Upland,CA,91786,(951) 234-5678,michaelc@yahoo.com,Anthem Essential,EPO,500,15,Tier 2,01/01/2022
+MBR-012,Angela,Martinez,01/19/1973,2200 Highland Ave,San Bernardino,CA,92405,(951) 345-7890,angela_martinez@hotmail.com,HealthNet Select,HDHP,1000,20,Tier 3,03/15/2022
+MBR-013,David,Wilson,08/25/1969,445 Arrow Hwy,Montclair,CA,91763,(909) 456-7891,david.wilson@outlook.com,CovCA Silver Plus,HMO,1500,25,Tier 1,06/01/2022
+MBR-014,Karen,Thompson,05/14/1983,7801 Haven Ave,Rancho Cucamonga,CA,91730,760.567.8901,kthompson@icloud.com,Cigna Choice,PPO,2000,30,Tier 2,09/01/2022
+MBR-015,STEVEN,BROWN,11/02/1991,1550 Kendall Dr,San Bernardino,CA,92407,(951) 678-9012,stevenb@me.com,United Premier,EPO,2500,35,Tier 3,01/01/2023
+MBR-016,Nancy,Garcia,1957-09-28,2400 E Washington St,Colton,CA,92324,(909) 789-0123,nancy_garcia@webmail.net,Aetna Value,HDHP,3000,40,Tier 1,03/01/2023
+MBR-017,Mark,Anderson,03/07/1976,500 Citrus Ave,Redlands,CA,92373,(760) 890-1234,mark.anderson@email.com,BlueShield Total,HMO,3500,45,Tier 2,07/01/2023
+MBR-018,Lisa,White,06/16/1984,777 W Foothill Blvd,Rialto,CA,92376,951.901.2345,lwhite@companymail.com,Kaiser Thrive,PPO,4000,50,Tier 3,10/01/2023
+MBR-019,DANIEL,HARRIS,12/22/1979,3900 Inland Empire Blvd,Ontario,CA,91764,(909) 012-3456,danielh@gmail.com,Anthem Essential,EPO,5000,10,Tier 1,01/01/2024
+MBR-020,Sandra,Clark,02/05/1962,1200 W Colton Ave,Redlands,CA,92374,(760) 123-4567,,HealthNet Select,HDHP,6000,15,Tier 2,04/01/2024
+MBR-021,Paul,Lewis,10/10/1987,4580 Ontario Mills Pkwy,Ontario,CA,91764,(951) 234-6789,paul.lewis@hotmail.com,CovCA Silver Plus,HMO,500,20,Tier 3,01/01/2022
+MBR-022,Deborah,Robinson,08/14/1971,500 E E St,Ontario,CA,91764,909.345.7892,drobinson@outlook.com,Cigna Choice,PPO,1000,25,Tier 1,03/15/2022
+MBR-023,ANDREW,WALKER,04/29/1993,3201 E Guasti Rd,Ontario,CA,91761,(760) 456-8903,andreww@icloud.com,United Premier,EPO,1500,30,Tier 2,06/01/2022
+MBR-024,Sharon,Hall,07/18/1966,1550 S Grove Ave,Ontario,CA,91761,(951) 567-9014,sharon_hall@me.com,Aetna Value,HDHP,2000,35,Tier 3,09/01/2022
+MBR-025,Richard,Allen,11/30/1958,400 N Vineyard Ave,Ontario,CA,91764,(909) 678-0125,richard.allen@webmail.net,BlueShield Total,HMO,2500,40,Tier 1,01/01/2023
+MBR-026,Ethan,Nguyen,1995-03-12,880 W Base Line Rd,Rialto,CA,92376,760.789.1236,enguyen@email.com,Kaiser Thrive,PPO,3000,45,Tier 2,03/01/2023
+MBR-027,OLIVIA,TORRES,11/28/1989,1234 E Foothill Blvd,Upland,CA,91786,(951) 890-2347,oliviat@companymail.com,Anthem Essential,EPO,3500,50,Tier 3,07/01/2023
+MBR-028,Liam,Patel,06/04/1997,500 N Mountain Ave,Upland,CA,91786,(909) 901-3458,liam_patel@gmail.com,HealthNet Select,HDHP,4000,10,Tier 1,10/01/2023
+MBR-029,Emma,Jackson,09/17/1986,2100 S Vineyard Ave,Ontario,CA,91761,(760) 012-4569,emma.jackson@yahoo.com,CovCA Silver Plus,HMO,5000,15,Tier 2,01/01/2024
+MBR-030,Noah,Hernandez,01/30/1992,400 E Holt Blvd,Ontario,CA,91761,(951) 123-5670,,Cigna Choice,PPO,6000,20,Tier 3,04/01/2024
+MBR-031,Ava,Moore,07/21/1975,600 W Foothill Blvd,Pomona,CA,91767,909.234.6781,avam@outlook.com,United Premier,EPO,500,25,Tier 1,01/01/2022
+MBR-032,WILLIAM,TAYLOR,04/08/1983,1000 E Mission Blvd,Pomona,CA,91766,(760) 345-7892,william_taylor@icloud.com,Aetna Value,HDHP,1000,30,Tier 2,03/15/2022
+MBR-033,Sophia,Thomas,10/15/1990,2500 S Garey Ave,Pomona,CA,91766,(951) 456-8903,sophia.thomas@me.com,BlueShield Total,HMO,1500,35,Tier 3,06/01/2022
+MBR-034,James,Jackson,02/28/1967,350 N Garey Ave,Pomona,CA,91767,(909) 567-9014,jjackson@webmail.net,Kaiser Thrive,PPO,2000,40,Tier 1,09/01/2022
+MBR-035,Isabella,White,08/11/1994,1800 W Temple Ave,Pomona,CA,91768,(760) 678-0125,isabellaw@email.com,Anthem Essential,EPO,2500,45,Tier 2,01/01/2023
+MBR-036,Benjamin,Harris,1978-05-19,2200 N Towne Ave,Pomona,CA,91767,951.789.1236,benjamin_harris@companymail.com,HealthNet Select,HDHP,3000,50,Tier 3,03/01/2023
+MBR-037,MIA,MARTIN,12/01/1988,400 S Garey Ave,Pomona,CA,91766,(909) 890-2347,mia.martin@gmail.com,CovCA Silver Plus,HMO,3500,10,Tier 1,07/01/2023
+MBR-038,Elijah,Garcia,03/25/1996,900 W Holt Ave,Pomona,CA,91768,(760) 901-3458,egarcia@yahoo.com,Cigna Choice,PPO,4000,15,Tier 2,10/01/2023
+MBR-039,Charlotte,Martinez,09/14/1972,1200 E Arrow Hwy,La Verne,CA,91750,(951) 012-4569,charlottem@hotmail.com,United Premier,EPO,5000,20,Tier 3,01/01/2024
+MBR-040,Oliver,Robinson,06/07/1985,2000 Foothill Blvd,La Verne,CA,91750,(909) 123-5670,,Aetna Value,HDHP,6000,25,Tier 1,04/01/2024
+MBR-041,Amelia,Clark,11/23/1991,1500 Bonita Ave,La Verne,CA,91750,760.234.6781,amelia.clark@icloud.com,BlueShield Total,HMO,500,30,Tier 2,01/01/2022
+MBR-042,JAMES,RODRIGUEZ,04/16/1977,800 N San Dimas Ave,San Dimas,CA,91773,(951) 345-7892,jrodriguez@me.com,Kaiser Thrive,PPO,1000,35,Tier 3,03/15/2022
+MBR-043,Harper,Lewis,08/30/1993,1100 W Arrow Hwy,San Dimas,CA,91773,(909) 456-8903,harperl@webmail.net,Anthem Essential,EPO,1500,40,Tier 1,06/01/2022
+MBR-044,Evelyn,Lee,01/12/1969,200 N Walnut Ave,San Dimas,CA,91773,(760) 567-9014,evelyn_lee@email.com,HealthNet Select,HDHP,2000,45,Tier 2,09/01/2022
+MBR-045,Alexander,Walker,07/05/1982,1600 E Route 66,Glendora,CA,91740,(951) 678-0125,alexander.walker@companymail.com,CovCA Silver Plus,HMO,2500,50,Tier 3,01/01/2023
+MBR-046,Abigail,Hall,1998-02-18,500 S Glendora Ave,Glendora,CA,91740,909.789.1236,ahall@gmail.com,Cigna Choice,PPO,3000,10,Tier 1,03/01/2023
+MBR-047,MICHAEL,ALLEN,10/27/1974,1400 E Alosta Ave,Glendora,CA,91741,(760) 890-2347,michaela@yahoo.com,United Premier,EPO,3500,15,Tier 2,07/01/2023
+MBR-048,Emily,Young,05/09/1987,900 W Citrus Ave,Azusa,CA,91702,(951) 901-3458,emily_young@hotmail.com,Aetna Value,HDHP,4000,20,Tier 3,10/01/2023
+MBR-049,Daniel,King,12/14/1995,200 N Todd Ave,Azusa,CA,91702,(909) 012-4569,daniel.king@outlook.com,BlueShield Total,HMO,5000,25,Tier 1,01/01/2024
+MBR-050,Matthew,Wright,03/21/1980,1000 W Foothill Blvd,Azusa,CA,91702,(760) 123-5670,,Kaiser Thrive,PPO,6000,30,Tier 2,04/01/2024
+MBR-051,Ella,Scott,09/03/1992,1800 E Arrow Hwy,Irwindale,CA,91702,951.234.6781,ellas@me.com,Anthem Essential,EPO,500,35,Tier 3,01/01/2022
+MBR-052,AIDEN,ADAMS,06/16/1976,2400 Vineyard Ave,Ontario,CA,91761,(909) 345-7892,aiden_adams@webmail.net,HealthNet Select,HDHP,1000,40,Tier 1,03/15/2022
+MBR-053,Grace,Nelson,01/29/1989,700 S Mountain Ave,Ontario,CA,91762,(760) 456-8904,grace.nelson@email.com,CovCA Silver Plus,HMO,1500,45,Tier 2,06/01/2022
+MBR-054,Logan,Carter,04/12/1994,1500 E 4th St,Ontario,CA,91764,(951) 567-9015,lcarter@companymail.com,Cigna Choice,PPO,2000,50,Tier 3,09/01/2022
+MBR-055,Zoey,Mitchell,11/08/1971,2800 E Inland Empire Blvd,Ontario,CA,91764,(909) 678-0126,zoeym@gmail.com,United Premier,EPO,2500,10,Tier 1,01/01/2023
+MBR-056,Lucas,Perez,1983-08-25,400 N Haven Ave,Ontario,CA,91764,760.789.1237,lucas_perez@yahoo.com,Aetna Value,HDHP,3000,15,Tier 2,03/01/2023
+MBR-057,LILY,ROBERTS,02/11/1990,1100 E Holt Blvd,Ontario,CA,91761,(951) 890-2348,lily.roberts@hotmail.com,BlueShield Total,HMO,3500,20,Tier 3,07/01/2023
+MBR-058,Mason,Turner,07/04/1978,600 S Euclid Ave,Ontario,CA,91762,(909) 901-3459,mturner@outlook.com,Kaiser Thrive,PPO,4000,25,Tier 1,10/01/2023
+MBR-059,Chloe,Phillips,10/17/1996,2000 E Riverside Dr,Ontario,CA,91761,(760) 012-4570,chloep@icloud.com,Anthem Essential,EPO,5000,30,Tier 2,01/01/2024
+MBR-060,Ethan,Campbell,03/30/1985,1300 W D St,Ontario,CA,91762,(951) 123-5671,,HealthNet Select,HDHP,6000,35,Tier 3,04/01/2024
+MBR-061,Penelope,Parker,12/13/1973,500 N Euclid Ave,Ontario,CA,91762,909.234.6782,penelope.parker@webmail.net,CovCA Silver Plus,HMO,500,40,Tier 1,01/01/2022
+MBR-062,SEBASTIAN,EVANS,05/26/1988,900 E Holt Blvd,Ontario,CA,91761,(760) 345-7893,sevans@email.com,Cigna Choice,PPO,1000,45,Tier 2,03/15/2022
+MBR-063,Riley,Edwards,01/08/1992,1700 W Holt Blvd,Ontario,CA,91762,(951) 456-8904,rileye@companymail.com,United Premier,EPO,1500,50,Tier 3,06/01/2022
+MBR-064,Jack,Collins,09/21/1979,300 S Mountain Ave,Ontario,CA,91762,(909) 567-9015,jack_collins@gmail.com,Aetna Value,HDHP,2000,10,Tier 1,09/01/2022
+MBR-065,Aurora,Stewart,06/03/1997,2200 E G St,Ontario,CA,91764,(760) 678-0126,aurora.stewart@yahoo.com,BlueShield Total,HMO,2500,15,Tier 2,01/01/2023
+MBR-066,Owen,Sanchez,1984-02-15,800 N Milliken Ave,Ontario,CA,91764,951.789.1237,osanchez@hotmail.com,Kaiser Thrive,PPO,3000,20,Tier 3,03/01/2023
+MBR-067,BELLA,MORRIS,07/28/1991,1400 E Millennium Ct,Ontario,CA,91764,(909) 890-2348,bellam@outlook.com,Anthem Essential,EPO,3500,25,Tier 1,07/01/2023
+MBR-068,Wyatt,Rogers,04/11/1976,600 N Milliken Ave,Ontario,CA,91764,(760) 901-3459,wyatt_rogers@icloud.com,HealthNet Select,HDHP,4000,30,Tier 2,10/01/2023
+MBR-069,Stella,Reed,11/24/1993,2600 E Airport Dr,Ontario,CA,91761,(951) 012-4570,stella.reed@me.com,CovCA Silver Plus,HMO,5000,35,Tier 3,01/01/2024
+MBR-070,Elias,Cook,08/07/1980,400 N Haven Ave,Ontario,CA,91764,(909) 123-5671,,Cigna Choice,PPO,6000,40,Tier 1,04/01/2024
+MBR-071,Victoria,Morgan,03/20/1987,1000 N Haven Ave,Ontario,CA,91764,760.234.6782,victoriam@email.com,United Premier,EPO,500,45,Tier 2,01/01/2022
+MBR-072,ISAAC,BELL,10/02/1995,700 E G St,Ontario,CA,91764,(951) 345-6789,isaac_bell@companymail.com,Aetna Value,HDHP,1000,50,Tier 3,03/15/2022
+MBR-073,Nora,Murphy,06/15/1968,1800 N Milliken Ave,Ontario,CA,91764,(951) 723-4561,nora.murphy@gmail.com,BlueShield Total,HMO,1500,10,Tier 1,06/01/2022
+MBR-074,Hudson,Bailey,01/28/1982,2100 E 4th St,Ontario,CA,91764,(951) 876-5432,hbailey@yahoo.com,Kaiser Thrive,PPO,2000,15,Tier 2,09/01/2022
+MBR-075,Leah,Rivera,09/10/1990,500 W G St,Ontario,CA,91762,(760) 555-1234,leahr@hotmail.com,Anthem Essential,EPO,2500,20,Tier 3,01/01/2023
+MBR-076,Grayson,Cooper,1977-04-23,1200 E B St,Ontario,CA,91762,909.888.7766,grayson_cooper@outlook.com,HealthNet Select,HDHP,3000,25,Tier 1,03/01/2023
+MBR-077,HANNAH,RICHARDSON,12/05/1994,600 W B St,Ontario,CA,91762,(909) 765-4321,hannah.richardson@icloud.com,CovCA Silver Plus,HMO,3500,30,Tier 2,07/01/2023
+MBR-078,Julian,Cox,07/19/1986,900 N Vine Ave,Ontario,CA,91764,(909) 654-3210,jcox@me.com,Cigna Choice,PPO,4000,35,Tier 3,10/01/2023
+MBR-079,Zoey,Howard,02/01/1973,1500 E Airport Dr,Ontario,CA,91761,(909) 543-2109,zoeyh@webmail.net,United Premier,EPO,5000,40,Tier 1,01/01/2024
+MBR-080,Levi,Ward,09/14/1989,400 N Turner Ave,Ontario,CA,91761,(760) 432-1098,,Aetna Value,HDHP,6000,45,Tier 2,04/01/2024
+MBR-081,Aria,Torres,04/27/1996,2000 W Holt Blvd,Ontario,CA,91762,760.321.0987,aria.torres@companymail.com,BlueShield Total,HMO,500,50,Tier 3,01/01/2022
+MBR-082,NATHAN,PETERSON,11/10/1981,700 W D St,Ontario,CA,91762,(951) 234-5678,npeterson@gmail.com,Kaiser Thrive,PPO,1000,10,Tier 1,03/15/2022
+MBR-083,Scarlett,Gray,06/23/1992,1300 N Euclid Ave,Ontario,CA,91762,(951) 345-7890,scarlettg@yahoo.com,Anthem Essential,EPO,1500,15,Tier 2,06/01/2022
+MBR-084,Gabriel,Ramirez,01/05/1975,800 W F St,Ontario,CA,91762,(909) 456-7891,gabriel_ramirez@hotmail.com,HealthNet Select,HDHP,2000,20,Tier 3,09/01/2022
+MBR-085,Lucy,James,08/18/1988,1600 N Turner Ave,Ontario,CA,91761,(760) 567-8901,lucy.james@outlook.com,CovCA Silver Plus,HMO,2500,25,Tier 1,01/01/2023
+MBR-086,Anthony,Watson,1997-03-31,400 E Emporia St,Ontario,CA,91761,951.678.9012,awatson@icloud.com,Cigna Choice,PPO,3000,30,Tier 2,03/01/2023
+MBR-087,ELEANOR,BROOKS,10/14/1983,1100 N Central Ave,Ontario,CA,91762,(909) 789-0123,eleanorb@me.com,United Premier,EPO,3500,35,Tier 3,07/01/2023
+MBR-088,Dylan,Kelly,05/27/1991,2300 W Airport Dr,Ontario,CA,91761,(760) 890-1234,dylan_kelly@webmail.net,Aetna Value,HDHP,4000,40,Tier 1,10/01/2023
+MBR-089,Paisley,Sanders,12/10/1978,600 N Vineyard Ave,Ontario,CA,91764,(951) 901-2345,paisley.sanders@email.com,BlueShield Total,HMO,5000,45,Tier 2,01/01/2024
+MBR-090,Christopher,Price,07/23/1985,1400 E Holt Ave,Ontario,CA,91761,(909) 012-3456,,Kaiser Thrive,PPO,6000,50,Tier 3,04/01/2024
+MBR-091,Savannah,Bennett,02/05/1993,900 N Sultana Ave,Ontario,CA,91764,760.123.4567,savannahb@gmail.com,Anthem Essential,EPO,500,10,Tier 1,01/01/2022
+MBR-092,JOSIAH,WOOD,09/18/1970,2500 E Riverside Dr,Ontario,CA,91761,(951) 234-6789,josiah_wood@yahoo.com,HealthNet Select,HDHP,1000,15,Tier 2,03/15/2022
+MBR-093,Hazel,Barnes,04/01/1987,700 W Emporia St,Ontario,CA,91761,(909) 345-7892,hazel.barnes@hotmail.com,CovCA Silver Plus,HMO,1500,20,Tier 3,06/01/2022
+MBR-094,Mateo,Ross,11/14/1994,1200 N Sultana Ave,Ontario,CA,91764,(760) 456-8903,mross@outlook.com,Cigna Choice,PPO,2000,25,Tier 1,09/01/2022
+MBR-095,Violet,Henderson,06/27/1979,400 E B St,Ontario,CA,91762,(951) 567-9014,violeth@icloud.com,United Premier,EPO,2500,30,Tier 2,01/01/2023
+MBR-096,Ethan,Nguyen B,1995-03-12,880 W Base Line Rd,Rialto,CA,92376,909.678.0125,ethan_nguyen b@me.com,Aetna Value,HDHP,3000,35,Tier 3,03/01/2023
+MBR-097,Olivia,Torres B,11/28/1989,1234 E Foothill Blvd,Upland,CA,91786,(760) 789-1236,olivia.torres b@webmail.net,BlueShield Total,HMO,3500,40,Tier 1,07/01/2023
+MBR-098,Liam,Patel B,06/04/1997,500 N Mountain Ave,Upland,CA,91786,(951) 890-2347,lpatel b@email.com,Kaiser Thrive,PPO,4000,45,Tier 2,10/01/2023
+MBR-099,Emma,Jackson B,09/17/1986,2100 S Vineyard Ave,Ontario,CA,91761,(909) 901-3458,emmaj@companymail.com,Anthem Essential,EPO,5000,50,Tier 3,01/01/2024
+MBR-100,Noah,Hernandez B,01/30/1992,400 E Holt Blvd,Ontario,CA,91761,(760) 012-4569,noah_hernandez b@gmail.com,HealthNet Select,HDHP,6000,10,Tier 1,04/01/2024

@@ -1,0 +1,101 @@
+contact_id,first_name,last_name,birth_date,street_address,city,state,zip_code,phone,email,account_rep,segment,annual_spend_usd,channel_preference,last_contact_date,nps_score
+CON-001,Michael,Chen,1980-07-30,1402 Foothill Blvd,Upland,CA,91786,951.345.6789,michael.chen@gmail.com,Alex Morales,High Value,100.0,Email,10/01/2024,0
+CON-002,Angela,Martinez,1973-01-19,2200 Highland Ave,San Bernardino,CA,92405,951.723.4561,amartinez@yahoo.com,Jordan Chen,Mid Value,313.7,SMS,09/15/2024,7
+CON-003,David,Wilson,1969-08-25,445 Arrow Hwy,Montclair,CA,91763,951.876.5432,davidw@hotmail.com,Taylor Kim,Entry,527.4,Push,08/27/2024,3
+CON-004,Karen,Thompson,1983-05-14,7801 Haven Ave,Rancho Cucamonga,CA,91730,760.555.1234,karen_thompson@outlook.com,Morgan Patel,At Risk,741.1,In-Store,07/12/2024,10
+CON-005,STEVEN,BROWN,1991-11-02,1550 Kendall Dr,San Bernardino,CA,92407,909.888.7766,steven.brown@icloud.com,Cameron Torres,Lapsed,954.8,Mail,06/03/2024,6
+CON-006,Nancy,Garcia,1957-09-28,2400 E Washington St,Colton,CA,92324,909.765.4321,ngarcia@me.com,Riley Nguyen,New,1168.5,Social,05/18/2024,2
+CON-007,Mark,Anderson,1976-03-07,500 Citrus Ave,Redlands,CA,92373,909.654.3210,,Avery Smith,VIP,1382.2,Phone,04/09/2024,9
+CON-008,Lisa,White,1984-06-16,777 W Foothill Blvd,Rialto,CA,92376,909.543.2109,lisa_white@email.com,Quinn Johnson,Prospect,1595.9,Email,03/21/2024,5
+CON-009,Daniel,Harris,1979-12-22,3900 Inland Empire Blvd,Ontario,California,91764,760.432.1098,daniel.harris@companymail.com,Sage Williams,High Value,1809.6,SMS,02/14/2024,1
+CON-010,Sandra,Clark,1962-02-05,1200 W Colton Ave,Redlands,CA,92374,760.321.0987,sclark@gmail.com,Reese Davis,Mid Value,2023.3,Push,01/08/2024,8
+CON-011,Paul,Lewis,1987-10-10,4580 Ontario Mills Pkwy,Ontario,CA,91764,951.234.5678,paull@yahoo.com,Alex Morales,Entry,2237.0,In-Store,11/22/2023,4
+CON-012,Deborah,Robinson,1971-08-14,500 E E St,Ontario,CA,91764,951.345.7890,deborah_robinson@hotmail.com,Jordan Chen,At Risk,2450.7,Mail,10/17/2023,0
+CON-013,Andrew,Walker,1993-04-29,3201 E Guasti Rd,Ontario,CA,91761,909.456.7891,andrew.walker@outlook.com,Taylor Kim,Lapsed,2664.4,Social,09/01/2023,7
+CON-014,Sharon,Hall,1966-07-18,1550 S Grove Ave,Ontario,CA,91761,760.567.8901,shall@icloud.com,Morgan Patel,New,2878.1,Phone,08/15/2023,3
+CON-015,RICHARD,ALLEN,1958-11-30,400 N Vineyard Ave,Ontario,CA,91764,951.678.9012,richarda@me.com,Cameron Torres,VIP,3091.8,Email,07/04/2023,10
+CON-016,Melissa,Young,1986-03-24,2000 Convention Center Way,Ontario,CA,91764,909.789.0123,melissa_young@webmail.net,Riley Nguyen,Prospect,3305.5,SMS,10/01/2024,6
+CON-017,Joseph,King,1974-09-05,777 Convention Way,Anaheim,CA,92802,760.890.1234,,Avery Smith,High Value,3519.2,Push,09/15/2024,2
+CON-018,Dorothy,Wright,1963-01-15,1313 Disneyland Dr,Anaheim,CA,92802,951.901.2345,dwright@companymail.com,Quinn Johnson,Mid Value,3732.9,In-Store,08/27/2024,9
+CON-019,Charles,Scott,1981-07-04,2000 E Katella Ave,Anaheim,California,92806,909.012.3456,charless@gmail.com,Sage Williams,Entry,3946.6,Mail,07/12/2024,5
+CON-020,Barbara,Adams,1970-05-20,1600 W Commonwealth Ave,Fullerton,CA,92833,760.123.4567,barbara_adams@yahoo.com,Reese Davis,At Risk,4160.3,Social,06/03/2024,1
+CON-021,Connor,Hughes,1990-02-14,500 W Valley Blvd,Alhambra,CA,91801,951.234.6789,connor.hughes@hotmail.com,Alex Morales,Lapsed,4374.0,Phone,05/18/2024,8
+CON-022,Nadia,Flores,1985-07-29,1200 S Garfield Ave,Alhambra,CA,91801,909.345.7892,nflores@outlook.com,Jordan Chen,New,4587.7,Email,04/09/2024,4
+CON-023,Tristan,Washington,1978-11-10,800 W Main St,Alhambra,CA,91801,760.456.8903,tristanw@icloud.com,Taylor Kim,VIP,4801.4,SMS,03/21/2024,0
+CON-024,Yolanda,Butler,1993-04-23,2100 W Commonwealth Ave,Fullerton,CA,91833,951.567.9014,yolanda_butler@me.com,Morgan Patel,Prospect,5015.1,Push,02/14/2024,7
+CON-025,FELIX,SIMMONS,1981-09-05,1500 N Harbor Blvd,Fullerton,CA,91835,909.678.0125,felix.simmons@webmail.net,Cameron Torres,High Value,5228.8,In-Store,01/08/2024,3
+CON-026,Roxanne,Foster,1996-01-18,700 E Chapman Ave,Fullerton,CA,91834,760.789.1236,rfoster@email.com,Riley Nguyen,Mid Value,5442.5,Mail,11/22/2023,10
+CON-027,Jasper,Gonzales,1974-06-02,300 N State College Blvd,Fullerton,CA,92831,951.890.2347,,Avery Smith,Entry,5656.2,Social,10/17/2023,6
+CON-028,Celeste,Bryant,1987-11-14,1900 N Placentia Ave,Fullerton,CA,92831,909.901.3458,celeste_bryant@gmail.com,Quinn Johnson,At Risk,5869.9,Phone,09/01/2023,2
+CON-029,Orion,Alexander,1992-04-28,600 W Orangethorpe Ave,Fullerton,California,92832,760.012.4569,orion.alexander@yahoo.com,Sage Williams,Lapsed,6083.6,Email,08/15/2023,9
+CON-030,Paloma,Russell,1969-10-11,2000 E Orangethorpe Ave,Anaheim,CA,92806,951.123.5670,prussell@hotmail.com,Reese Davis,New,6297.3,SMS,07/04/2023,5
+CON-031,Silas,Griffin,1983-03-24,900 N Magnolia Ave,Anaheim,CA,92801,909.234.6781,silasg@outlook.com,Alex Morales,VIP,6511.0,Push,10/01/2024,1
+CON-032,Ingrid,Diaz,1995-08-07,1600 W Lincoln Ave,Anaheim,CA,92801,760.345.7892,ingrid_diaz@icloud.com,Jordan Chen,Prospect,6724.7,In-Store,09/15/2024,8
+CON-033,Xavier,Hayes,1977-01-20,400 S Euclid Ave,Anaheim,CA,92802,951.456.8903,xavier.hayes@me.com,Taylor Kim,High Value,6938.4,Mail,08/27/2024,4
+CON-034,Freya,Myers,1991-06-04,2500 W Ball Rd,Anaheim,CA,92804,909.567.9014,fmyers@webmail.net,Morgan Patel,Mid Value,7152.1,Social,07/12/2024,0
+CON-035,ROWAN,FORD,1980-11-16,1100 S Beach Blvd,Anaheim,CA,92804,760.678.0125,rowanf@email.com,Cameron Torres,Entry,7365.8,Phone,06/03/2024,7
+CON-036,Thalia,Hamilton,1988-04-29,700 W Cerritos Ave,Anaheim,CA,92805,951.789.1236,thalia_hamilton@companymail.com,Riley Nguyen,At Risk,7579.5,Email,05/18/2024,3
+CON-037,Cyrus,Graham,1972-09-13,1800 E South St,Anaheim,CA,92805,909.890.2347,,Avery Smith,Lapsed,7793.2,SMS,04/09/2024,10
+CON-038,Delia,Sullivan,1997-02-26,300 N Anaheim Blvd,Anaheim,CA,92805,760.901.3458,dsullivan@yahoo.com,Quinn Johnson,New,8006.9,Push,03/21/2024,6
+CON-039,Emmett,Wallace,1984-07-10,2200 W La Palma Ave,Anaheim,California,92801,951.012.4569,emmettw@hotmail.com,Sage Williams,VIP,8220.6,In-Store,02/14/2024,2
+CON-040,Iris,Woods,1990-12-23,1000 E La Palma Ave,Anaheim,CA,92806,909.123.5670,iris_woods@outlook.com,Reese Davis,Prospect,8434.3,Mail,01/08/2024,9
+CON-041,Phoebe,Cole,1976-05-07,500 N Euclid St,Anaheim,CA,92801,760.234.6781,phoebe.cole@icloud.com,Alex Morales,High Value,8648.0,Social,11/22/2023,5
+CON-042,Declan,West,1993-10-20,1400 W Crescent Ave,Anaheim,CA,92801,951.345.7892,dwest@me.com,Jordan Chen,Mid Value,8861.7,Phone,10/17/2023,1
+CON-043,Serena,Jordan,1982-03-02,800 N East St,Anaheim,CA,92805,909.456.8903,serenaj@webmail.net,Taylor Kim,Entry,9075.4,Email,09/01/2023,8
+CON-044,Rupert,Owens,1965-08-15,2800 W Lincoln Ave,Anaheim,CA,92801,760.567.9014,rupert_owens@email.com,Morgan Patel,At Risk,9289.1,SMS,08/15/2023,4
+CON-045,VALENTINA,REYNOLDS,1998-01-28,600 S Magnolia Ave,Anaheim,CA,92804,951.678.0125,valentina.reynolds@companymail.com,Cameron Torres,Lapsed,9502.8,Push,07/04/2023,0
+CON-046,Barnaby,Fisher,1979-06-11,1700 E Ball Rd,Anaheim,CA,92805,909.789.1236,bfisher@gmail.com,Riley Nguyen,New,9716.5,In-Store,10/01/2024,7
+CON-047,Ramona,Ellis,1986-11-24,400 W Cypress St,Anaheim,CA,92805,760.890.2347,,Avery Smith,VIP,9930.2,Mail,09/15/2024,3
+CON-048,Leopold,Harrison,1973-04-08,1200 N Anaheim Blvd,Anaheim,CA,92801,951.901.3458,leopold_harrison@hotmail.com,Quinn Johnson,Prospect,10143.9,Social,08/27/2024,10
+CON-049,Cordelia,Gibson,1994-09-21,900 S Euclid Ave,Anaheim,California,92802,909.012.4569,cordelia.gibson@outlook.com,Sage Williams,High Value,10357.6,Phone,07/12/2024,6
+CON-050,Basil,Mendoza,1967-02-03,2100 E Lincoln Ave,Anaheim,CA,92806,760.123.5670,bmendoza@icloud.com,Reese Davis,Mid Value,10571.3,Email,06/03/2024,2
+CON-051,Isadora,Armstrong,1991-07-17,700 W Vermont Ave,Anaheim,CA,92805,951.234.6781,isadoraa@me.com,Alex Morales,Entry,10785.0,SMS,05/18/2024,9
+CON-052,Theron,Stone,1985-12-30,1500 N Harbor Blvd,Anaheim,CA,92801,909.345.7892,theron_stone@webmail.net,Jordan Chen,At Risk,10998.7,Push,04/09/2024,5
+CON-053,Calliope,Garrett,1977-05-13,300 S Harbor Blvd,Anaheim,CA,92805,760.456.8904,calliope.garrett@email.com,Taylor Kim,Lapsed,11212.4,In-Store,03/21/2024,1
+CON-054,Edmund,Newman,1989-10-26,1100 W Vermont Ave,Anaheim,CA,92805,951.567.9015,enewman@companymail.com,Morgan Patel,New,11426.1,Mail,02/14/2024,8
+CON-055,LAVINIA,PIERCE,1996-03-09,2600 E La Palma Ave,Anaheim,CA,92806,909.678.0126,laviniap@gmail.com,Cameron Torres,VIP,11639.8,Social,01/08/2024,4
+CON-056,Percival,Barnes,1971-08-23,800 W Orange Ave,Anaheim,CA,92868,760.789.1237,percival_barnes@yahoo.com,Riley Nguyen,Prospect,11853.5,Phone,11/22/2023,0
+CON-057,Seraphina,Long,1988-01-05,1900 S Harbor Blvd,Anaheim,CA,92802,951.890.2348,,Avery Smith,High Value,12067.2,Email,10/17/2023,7
+CON-058,Leander,Patterson,1994-06-19,500 W Orangewood Ave,Anaheim,CA,92802,909.901.3459,lpatterson@outlook.com,Quinn Johnson,Mid Value,12280.9,SMS,09/01/2023,3
+CON-059,Araminta,Hughes,1983-11-01,1300 E Orangewood Ave,Anaheim,CA,92805,760.012.4570,aramintah@icloud.com,Sage Williams,Entry,12494.6,Push,08/15/2023,10
+CON-060,Griffith,Ramirez,1975-04-14,700 S Anaheim Blvd,Anaheim,CA,92805,951.123.5671,griffith_ramirez@me.com,Reese Davis,At Risk,12708.3,In-Store,07/04/2023,6
+CON-061,Xiomara,Jenkins,1992-09-28,2000 W Anaheim St,Anaheim,CA,92801,909.234.6782,xiomara.jenkins@webmail.net,Alex Morales,Lapsed,12922.0,Mail,10/01/2024,2
+CON-062,Rutherford,Perry,1980-02-10,400 N Lemon St,Anaheim,CA,92805,760.345.7893,rperry@email.com,Jordan Chen,New,13135.7,Social,09/15/2024,9
+CON-063,Sophronia,Powell,1997-07-24,1600 E Anaheim St,Anaheim,CA,92805,951.456.8904,sophroniap@companymail.com,Taylor Kim,VIP,13349.4,Phone,08/27/2024,5
+CON-064,Alistair,Long,1968-12-07,900 W Cerritos Ave,Anaheim,CA,92805,909.567.9015,alistair_long@gmail.com,Morgan Patel,Prospect,13563.1,Email,07/12/2024,1
+CON-065,MILLICENT,PATTERSON,1985-05-20,1200 N Lemon St,Anaheim,CA,92805,760.678.0126,millicent.patterson@yahoo.com,Cameron Torres,High Value,13776.8,SMS,06/03/2024,8
+CON-066,Thaddeus,Hughes,1993-10-02,2400 E Orangethorpe Ave,Anaheim,CA,92806,951.789.1237,thughes@hotmail.com,Riley Nguyen,Mid Value,13990.5,Push,05/18/2024,4
+CON-067,Wilhelmina,Jenkins,1979-03-16,600 W La Palma Ave,Anaheim,CA,92801,909.890.2348,,Avery Smith,Entry,14204.2,In-Store,04/09/2024,0
+CON-068,Cornelius,Perry,1986-08-29,1800 S Euclid Ave,Anaheim,CA,92802,760.901.3459,cornelius_perry@icloud.com,Quinn Johnson,At Risk,14417.9,Mail,03/21/2024,7
+CON-069,Araminta,Powell,1972-01-11,300 E Anaheim Blvd,Anaheim,CA,92805,951.012.4570,araminta.powell@me.com,Sage Williams,Lapsed,14631.6,Social,02/14/2024,3
+CON-070,Ptolemy,Long,1990-06-24,1500 W Cypress St,Anaheim,CA,92801,909.123.5671,plong@webmail.net,Reese Davis,New,14845.3,Phone,01/08/2024,10
+CON-071,Clementine,Patterson,1983-11-07,800 E Vermont Ave,Anaheim,CA,92802,760.234.6782,clementinep@email.com,Alex Morales,VIP,15059.0,Email,11/22/2023,6
+CON-072,Oberon,Hughes,1976-04-20,2200 N Magnolia Ave,Anaheim,CA,92801,951.345.6789,oberon_hughes@companymail.com,Jordan Chen,Prospect,15272.7,SMS,10/17/2023,2
+CON-073,Zinnia,Jenkins,1994-09-03,400 S Lemon St,Anaheim,CA,92805,951.723.4561,zinnia.jenkins@gmail.com,Taylor Kim,High Value,15486.4,Push,09/01/2023,9
+CON-074,Algernon,Perry,1981-02-15,1100 E Cypress St,Anaheim,CA,92805,951.876.5432,aperry@yahoo.com,Morgan Patel,Mid Value,15700.1,In-Store,08/15/2023,5
+CON-075,PEREGRINE,POWELL,1988-07-29,700 W Orange Ave,Anaheim,CA,92868,760.555.1234,peregrinep@hotmail.com,Cameron Torres,Entry,15913.8,Mail,07/04/2023,1
+CON-076,Lavender,Long,1965-12-11,1900 N Euclid Ave,Anaheim,CA,92801,909.888.7766,lavender_long@outlook.com,Riley Nguyen,At Risk,16127.5,Social,10/01/2024,8
+CON-077,Thyrza,Patterson,1992-05-25,500 E Orange Ave,Anaheim,CA,92868,909.765.4321,,Avery Smith,Lapsed,16341.2,Phone,09/15/2024,4
+CON-078,Crispin,Hughes,1977-10-08,1300 W Orange Ave,Anaheim,CA,92868,909.654.3210,chughes@me.com,Quinn Johnson,New,16554.9,Email,08/27/2024,0
+CON-079,Venetia,Jenkins,1984-03-21,2500 N Harbor Blvd,Anaheim,CA,92801,909.543.2109,venetiaj@webmail.net,Sage Williams,VIP,16768.6,SMS,07/12/2024,7
+CON-080,Lysander,Perry,1996-08-04,600 E Cypress St,Anaheim,CA,92805,760.432.1098,lysander_perry@email.com,Reese Davis,Prospect,16982.3,Push,06/03/2024,3
+CON-081,Griselda,Powell,1973-01-17,1700 W Orange Ave,Anaheim,CA,92868,760.321.0987,griselda.powell@companymail.com,Alex Morales,High Value,17196.0,In-Store,05/18/2024,10
+CON-082,Algernon,Long,1989-06-30,400 E Orange Ave,Anaheim,CA,92868,951.234.5678,along@gmail.com,Jordan Chen,Mid Value,17409.7,Mail,04/09/2024,6
+CON-083,Amaranta,Patterson,1980-11-13,1200 N Harbor Blvd,Anaheim,CA,92801,951.345.7890,amarantap@yahoo.com,Taylor Kim,Entry,17623.4,Social,03/21/2024,2
+CON-084,Zephyrine,Hughes,1997-04-26,900 E Orange Ave,Anaheim,CA,92868,909.456.7891,zephyrine_hughes@hotmail.com,Morgan Patel,At Risk,17837.1,Phone,02/14/2024,9
+CON-085,FLORENTINE,JENKINS,1974-09-09,2100 W Orange Ave,Anaheim,CA,92868,760.567.8901,florentine.jenkins@outlook.com,Cameron Torres,Lapsed,18050.8,Email,01/08/2024,5
+CON-086,Meridian,Perry,1991-02-22,700 N Harbor Blvd,Anaheim,CA,92801,951.678.9012,mperry@icloud.com,Riley Nguyen,New,18264.5,SMS,11/22/2023,1
+CON-087,Seraphiel,Powell,1986-07-05,1500 E Orange Ave,Anaheim,CA,92868,909.789.0123,seraphielp@me.com,Avery Smith,VIP,18478.2,Push,10/17/2023,8
+CON-088,Anacreon,Long,1978-12-19,300 W Orange Ave,Anaheim,CA,92868,760.890.1234,anacreon_long@webmail.net,Quinn Johnson,Prospect,18691.9,In-Store,09/01/2023,4
+CON-089,Tanaquil,Patterson,1995-05-01,1100 N Harbor Blvd,Anaheim,CA,92801,951.901.2345,tanaquil.patterson@email.com,Sage Williams,High Value,18905.6,Mail,08/15/2023,0
+CON-090,Connor,Hughes B,1990-02-14,500 W Valley Blvd,Alhambra,CA,91801,909.012.3456,chughes b@companymail.com,Reese Davis,Mid Value,19119.3,Social,07/04/2023,7
+CON-091,Nadia,Flores B,1985-07-29,1200 S Garfield Ave,Alhambra,CA,91801,760.123.4567,nadiaf@gmail.com,Alex Morales,Entry,19333.0,Phone,10/01/2024,3
+CON-092,Tristan,Washington B,1978-11-10,800 W Main St,Alhambra,CA,91801,951.234.6789,tristan_washington b@yahoo.com,Jordan Chen,At Risk,19546.7,Email,09/15/2024,10
+CON-093,Yolanda,Butler B,1993-04-23,2100 W Commonwealth Ave,Fullerton,CA,91833,909.345.7892,yolanda.butler b@hotmail.com,Taylor Kim,Lapsed,19760.4,SMS,08/27/2024,6
+CON-094,Felix,Simmons B,1981-09-05,1500 N Harbor Blvd,Fullerton,CA,91835,760.456.8903,fsimmons b@outlook.com,Morgan Patel,New,19974.1,Push,07/12/2024,2
+CON-095,ROXANNE,FOSTER B,1996-01-18,700 E Chapman Ave,Fullerton,CA,91834,951.567.9014,roxannef@icloud.com,Cameron Torres,VIP,20187.8,In-Store,06/03/2024,9
+CON-096,Jasper,Gonzales B,1974-06-02,300 N State College Blvd,Fullerton,CA,92831,909.678.0125,jasper_gonzales b@me.com,Riley Nguyen,Prospect,20401.5,Mail,05/18/2024,5
+CON-097,Celeste,Bryant B,1987-11-14,1900 N Placentia Ave,Fullerton,CA,92831,760.789.1236,celeste.bryant b@webmail.net,Avery Smith,High Value,20615.2,Social,04/09/2024,1
+CON-098,Orion,Alexander B,1992-04-28,600 W Orangethorpe Ave,Fullerton,CA,92832,951.890.2347,oalexander b@email.com,Quinn Johnson,Mid Value,20828.9,Phone,03/21/2024,8
+CON-099,Paloma,Russell B,1969-10-11,2000 E Orangethorpe Ave,Anaheim,CA,92806,909.901.3458,palomar@companymail.com,Sage Williams,Entry,21042.6,Email,02/14/2024,4
+CON-100,Silas,Griffin B,1983-03-24,900 N Magnolia Ave,Anaheim,CA,92801,760.012.4569,silas_griffin b@gmail.com,Reese Davis,At Risk,21256.3,SMS,01/08/2024,0

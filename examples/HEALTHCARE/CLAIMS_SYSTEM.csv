@@ -1,0 +1,101 @@
+claim_id,first_name,last_name,birth_date,street_address,city,state,zip_code,phone,email,claim_type,claim_amount_usd,claim_status,provider_name,service_date,diagnosis_code
+CLM-001,MICHAEL,CHEN,1980-07-30,1402 Foothill Blvd,Upland,CA,91786,9513456789,michael.chen@gmail.com,Medical,150.0,Paid,Inland Empire Medical Group,01/14/2024,Z00.00
+CLM-002,Angela,Martinez,1973-01-19,2200 Highland Ave,San Bernardino,CA,92405,9517234561,amartinez@yahoo.com,Dental,223.5,Pending,Kaiser Permanente,03/22/2024,J06.9
+CLM-003,David,Wilson,1969-08-25,445 Arrow Hwy,Montclair,CA,91763,9518765432,davidw@hotmail.com,Vision,297.0,Denied,Loma Linda Medical Center,05/08/2024,M54.5
+CLM-004,Karen,Thompson,1983-05-14,7801 Haven Ave,Rancho Cucamonga,CA,91730,7605551234,,Pharmacy,370.5,In Review,Riverside University Health,07/16/2024,I10
+CLM-005,STEVEN,BROWN,1991-11-02,1550 Kendall Dr,San Bernardino,CA,92407,9098887766,steven.brown@icloud.com,Mental Health,444.0,Appealed,St. Bernardine Medical,09/03/2024,E11.9
+CLM-006,Nancy,Garcia,1957-09-28,2400 E Washington St,Colton,CA,92324,9097654321,ngarcia@me.com,Physical Therapy,517.5,Closed,Arrowhead Regional,11/19/2024,F32.1
+CLM-007,Mark,Anderson,1976-03-07,500 Citrus Ave,Redlands,CA,92373,9096543210,marka@webmail.net,Emergency,591.0,Paid,Desert Regional Medical,02/27/2024,J45.901
+CLM-008,Lisa,White,1984-06-16,777 W Foothill Blvd,Rialto,California,92376,9095432109,lisa_white@email.com,Preventive,664.5,Pending,Eisenhower Health,04/11/2024,K21.0
+CLM-009,DANIEL,HARRIS,1979-12-22,3900 Inland Empire Blvd,Ontario,CA,91764,7604321098,daniel.harris@companymail.com,Medical,738.0,Denied,Hi-Desert Medical,06/25/2024,M17.11
+CLM-010,Sandra,Clark,1962-02-05,1200 W Colton Ave,Redlands,CA,92374,7603210987,sclark@gmail.com,Dental,811.5,In Review,Pomona Valley Hospital,08/07/2024,N39.0
+CLM-011,Paul,Lewis,1987-10-10,4580 Ontario Mills Pkwy,Ontario,CA,91764,9512345678,paull@yahoo.com,Vision,885.0,Appealed,Inland Empire Medical Group,10/30/2024,Z00.00
+CLM-012,Deborah,Robinson,1971-08-14,500 E E St,Ontario,CA,91764,9513457890,deborah_robinson@hotmail.com,Pharmacy,958.5,Closed,Kaiser Permanente,12/05/2024,J06.9
+CLM-013,ANDREW,WALKER,1993-04-29,3201 E Guasti Rd,Ontario,CA,91761,9094567891,andrew.walker@outlook.com,Mental Health,1032.0,Paid,Loma Linda Medical Center,01/19/2025,M54.5
+CLM-014,Sharon,Hall,1966-07-18,1550 S Grove Ave,Ontario,CA,91761,7605678901,,Physical Therapy,1105.5,Pending,Riverside University Health,03/06/2025,I10
+CLM-015,Richard,Allen,1958-11-30,400 N Vineyard Ave,Ontario,CA,91764,9516789012,richarda@me.com,Emergency,1179.0,Denied,St. Bernardine Medical,05/21/2025,E11.9
+CLM-016,Melissa,Young,1986-03-24,2000 Convention Center Way,Ontario,CA,91764,9097890123,melissa_young@webmail.net,Preventive,1252.5,In Review,Arrowhead Regional,07/09/2025,F32.1
+CLM-017,JOSEPH,KING,1974-09-05,777 Convention Way,Anaheim,CA,92802,7608901234,joseph.king@email.com,Medical,1326.0,Appealed,Desert Regional Medical,09/17/2025,J45.901
+CLM-018,Dorothy,Wright,1963-01-15,1313 Disneyland Dr,Anaheim,California,92802,9519012345,dwright@companymail.com,Dental,1399.5,Closed,Eisenhower Health,11/02/2025,K21.0
+CLM-019,Charles,Scott,1981-07-04,2000 E Katella Ave,Anaheim,CA,92806,9090123456,charless@gmail.com,Vision,1473.0,Paid,Hi-Desert Medical,02/14/2025,M17.11
+CLM-020,Barbara,Adams,1970-05-20,1600 W Commonwealth Ave,Fullerton,CA,92833,7601234567,barbara_adams@yahoo.com,Pharmacy,1546.5,Pending,Pomona Valley Hospital,04/28/2025,N39.0
+CLM-021,ETHAN,NGUYEN,1995-03-12,880 W Base Line Rd,Rialto,CA,92376,9512346789,ethan.nguyen@hotmail.com,Mental Health,1620.0,Denied,Inland Empire Medical Group,06/12/2025,Z00.00
+CLM-022,Olivia,Torres,1989-11-28,1234 E Foothill Blvd,Upland,CA,91786,9093457892,otorres@outlook.com,Physical Therapy,1693.5,In Review,Kaiser Permanente,08/26/2025,J06.9
+CLM-023,Liam,Patel,1997-06-04,500 N Mountain Ave,Upland,CA,91786,7604568903,liamp@icloud.com,Emergency,1767.0,Appealed,Loma Linda Medical Center,10/14/2025,M54.5
+CLM-024,Emma,Jackson,1986-09-17,2100 S Vineyard Ave,Ontario,CA,91761,9515679014,,Preventive,1840.5,Closed,Riverside University Health,12/29/2025,I10
+CLM-025,NOAH,HERNANDEZ,1992-01-30,400 E Holt Blvd,Ontario,CA,91761,9096780125,noah.hernandez@webmail.net,Medical,1914.0,Paid,St. Bernardine Medical,01/08/2024,E11.9
+CLM-026,Ava,Moore,1975-07-21,600 W Foothill Blvd,Pomona,CA,91767,7607891236,amoore@email.com,Dental,1987.5,Pending,Arrowhead Regional,03/15/2024,F32.1
+CLM-027,William,Taylor,1983-04-08,1000 E Mission Blvd,Pomona,CA,91766,9518902347,williamt@companymail.com,Vision,2061.0,Denied,Desert Regional Medical,05/01/2024,J45.901
+CLM-028,Sophia,Thomas,1990-10-15,2500 S Garey Ave,Pomona,California,91766,9099013458,sophia_thomas@gmail.com,Pharmacy,2134.5,In Review,Eisenhower Health,07/19/2024,K21.0
+CLM-029,JAMES,JACKSON,1967-02-28,350 N Garey Ave,Pomona,CA,91767,7600124569,james.jackson@yahoo.com,Mental Health,2208.0,Appealed,Hi-Desert Medical,09/26/2024,M17.11
+CLM-030,Isabella,White,1994-08-11,1800 W Temple Ave,Pomona,CA,91768,9511235670,iwhite@hotmail.com,Physical Therapy,2281.5,Closed,Pomona Valley Hospital,11/11/2024,N39.0
+CLM-031,Benjamin,Harris,1978-05-19,2200 N Towne Ave,Pomona,CA,91767,9092346781,benjaminh@outlook.com,Emergency,2355.0,Paid,Inland Empire Medical Group,01/14/2024,Z00.00
+CLM-032,Mia,Martin,1988-12-01,400 S Garey Ave,Pomona,CA,91766,7603457892,mia_martin@icloud.com,Preventive,2428.5,Pending,Kaiser Permanente,03/22/2024,J06.9
+CLM-033,ELIJAH,GARCIA,1996-03-25,900 W Holt Ave,Pomona,CA,91768,9514568903,elijah.garcia@me.com,Medical,2502.0,Denied,Loma Linda Medical Center,05/08/2024,M54.5
+CLM-034,Charlotte,Martinez,1972-09-14,1200 E Arrow Hwy,La Verne,CA,91750,9095679014,,Dental,2575.5,In Review,Riverside University Health,07/16/2024,I10
+CLM-035,Oliver,Robinson,1985-06-07,2000 Foothill Blvd,La Verne,CA,91750,7606780125,oliverr@email.com,Vision,2649.0,Appealed,St. Bernardine Medical,09/03/2024,E11.9
+CLM-036,Amelia,Clark,1991-11-23,1500 Bonita Ave,La Verne,CA,91750,9517891236,amelia_clark@companymail.com,Pharmacy,2722.5,Closed,Arrowhead Regional,11/19/2024,F32.1
+CLM-037,JAMES,RODRIGUEZ,1977-04-16,800 N San Dimas Ave,San Dimas,CA,91773,9098902347,james.rodriguez@gmail.com,Mental Health,2796.0,Paid,Desert Regional Medical,02/27/2024,J45.901
+CLM-038,Harper,Lewis,1993-08-30,1100 W Arrow Hwy,San Dimas,California,91773,7609013458,hlewis@yahoo.com,Physical Therapy,2869.5,Pending,Eisenhower Health,04/11/2024,K21.0
+CLM-039,Evelyn,Lee,1969-01-12,200 N Walnut Ave,San Dimas,CA,91773,9510124569,evelynl@hotmail.com,Emergency,2943.0,Denied,Hi-Desert Medical,06/25/2024,M17.11
+CLM-040,Alexander,Walker,1982-07-05,1600 E Route 66,Glendora,CA,91740,9091235670,alexander_walker@outlook.com,Preventive,3016.5,In Review,Pomona Valley Hospital,08/07/2024,N39.0
+CLM-041,ABIGAIL,HALL,1998-02-18,500 S Glendora Ave,Glendora,CA,91740,7602346781,abigail.hall@icloud.com,Medical,3090.0,Appealed,Inland Empire Medical Group,10/30/2024,Z00.00
+CLM-042,Michael,Allen,1974-10-27,1400 E Alosta Ave,Glendora,CA,91741,9513457892,mallen@me.com,Dental,3163.5,Closed,Kaiser Permanente,12/05/2024,J06.9
+CLM-043,Emily,Young,1987-05-09,900 W Citrus Ave,Azusa,CA,91702,9094568903,emilyy@webmail.net,Vision,3237.0,Paid,Loma Linda Medical Center,01/19/2025,M54.5
+CLM-044,Daniel,King,1995-12-14,200 N Todd Ave,Azusa,CA,91702,7605679014,,Pharmacy,3310.5,Pending,Riverside University Health,03/06/2025,I10
+CLM-045,MATTHEW,WRIGHT,1980-03-21,1000 W Foothill Blvd,Azusa,CA,91702,9516780125,matthew.wright@companymail.com,Mental Health,3384.0,Denied,St. Bernardine Medical,05/21/2025,E11.9
+CLM-046,Ella,Scott,1992-09-03,1800 E Arrow Hwy,Irwindale,CA,91702,9097891236,escott@gmail.com,Physical Therapy,3457.5,In Review,Arrowhead Regional,07/09/2025,F32.1
+CLM-047,Aiden,Adams,1976-06-16,2400 Vineyard Ave,Ontario,CA,91761,7608902347,aidena@yahoo.com,Emergency,3531.0,Appealed,Desert Regional Medical,09/17/2025,J45.901
+CLM-048,Grace,Nelson,1989-01-29,700 S Mountain Ave,Ontario,California,91762,9519013458,grace_nelson@hotmail.com,Preventive,3604.5,Closed,Eisenhower Health,11/02/2025,K21.0
+CLM-049,LOGAN,CARTER,1994-04-12,1500 E 4th St,Ontario,CA,91764,9090124569,logan.carter@outlook.com,Medical,3678.0,Paid,Hi-Desert Medical,02/14/2025,M17.11
+CLM-050,Zoey,Mitchell,1971-11-08,2800 E Inland Empire Blvd,Ontario,CA,91764,7601235670,zmitchell@icloud.com,Dental,3751.5,Pending,Pomona Valley Hospital,04/28/2025,N39.0
+CLM-051,Lucas,Perez,1983-08-25,400 N Haven Ave,Ontario,CA,91764,9512346781,lucasp@me.com,Vision,3825.0,Denied,Inland Empire Medical Group,06/12/2025,Z00.00
+CLM-052,Lily,Roberts,1990-02-11,1100 E Holt Blvd,Ontario,CA,91761,9093457892,lily_roberts@webmail.net,Pharmacy,3898.5,In Review,Kaiser Permanente,08/26/2025,J06.9
+CLM-053,MASON,TURNER,1978-07-04,600 S Euclid Ave,Ontario,CA,91762,7604568904,mason.turner@email.com,Mental Health,3972.0,Appealed,Loma Linda Medical Center,10/14/2025,M54.5
+CLM-054,Chloe,Phillips,1996-10-17,2000 E Riverside Dr,Ontario,CA,91761,9515679015,,Physical Therapy,4045.5,Closed,Riverside University Health,12/29/2025,I10
+CLM-055,Ethan,Campbell,1985-03-30,1300 W D St,Ontario,CA,91762,9096780126,ethanc@gmail.com,Emergency,4119.0,Paid,St. Bernardine Medical,01/08/2024,E11.9
+CLM-056,Penelope,Parker,1973-12-13,500 N Euclid Ave,Ontario,CA,91762,7607891237,penelope_parker@yahoo.com,Preventive,4192.5,Pending,Arrowhead Regional,03/15/2024,F32.1
+CLM-057,SEBASTIAN,EVANS,1988-05-26,900 E Holt Blvd,Ontario,CA,91761,9518902348,sebastian.evans@hotmail.com,Medical,4266.0,Denied,Desert Regional Medical,05/01/2024,J45.901
+CLM-058,Riley,Edwards,1992-01-08,1700 W Holt Blvd,Ontario,CA,91762,9099013459,redwards@outlook.com,Dental,4339.5,In Review,Eisenhower Health,07/19/2024,K21.0
+CLM-059,Jack,Collins,1979-09-21,300 S Mountain Ave,Ontario,CA,91762,7600124570,jackc@icloud.com,Vision,4413.0,Appealed,Hi-Desert Medical,09/26/2024,M17.11
+CLM-060,Aurora,Stewart,1997-06-03,2200 E G St,Ontario,CA,91764,9511235671,aurora_stewart@me.com,Pharmacy,4486.5,Closed,Pomona Valley Hospital,11/11/2024,N39.0
+CLM-061,OWEN,SANCHEZ,1984-02-15,800 N Milliken Ave,Ontario,CA,91764,9092346782,owen.sanchez@webmail.net,Mental Health,4560.0,Paid,Inland Empire Medical Group,01/14/2024,Z00.00
+CLM-062,Bella,Morris,1991-07-28,1400 E Millennium Ct,Ontario,CA,91764,7603457893,bmorris@email.com,Physical Therapy,4633.5,Pending,Kaiser Permanente,03/22/2024,J06.9
+CLM-063,Wyatt,Rogers,1976-04-11,600 N Milliken Ave,Ontario,CA,91764,9514568904,wyattr@companymail.com,Emergency,4707.0,Denied,Loma Linda Medical Center,05/08/2024,M54.5
+CLM-064,Stella,Reed,1993-11-24,2600 E Airport Dr,Ontario,CA,91761,9095679015,,Preventive,4780.5,In Review,Riverside University Health,07/16/2024,I10
+CLM-065,ELIAS,COOK,1980-08-07,400 N Haven Ave,Ontario,CA,91764,7606780126,elias.cook@yahoo.com,Medical,4854.0,Appealed,St. Bernardine Medical,09/03/2024,E11.9
+CLM-066,Victoria,Morgan,1987-03-20,1000 N Haven Ave,Ontario,CA,91764,9517891237,vmorgan@hotmail.com,Dental,4927.5,Closed,Arrowhead Regional,11/19/2024,F32.1
+CLM-067,Isaac,Bell,1995-10-02,700 E G St,Ontario,CA,91764,9098902348,isaacb@outlook.com,Vision,5001.0,Paid,Desert Regional Medical,02/27/2024,J45.901
+CLM-068,Nora,Murphy,1968-06-15,1800 N Milliken Ave,Ontario,CA,91764,7609013459,nora_murphy@icloud.com,Pharmacy,5074.5,Pending,Eisenhower Health,04/11/2024,K21.0
+CLM-069,HUDSON,BAILEY,1982-01-28,2100 E 4th St,Ontario,CA,91764,9510124570,hudson.bailey@me.com,Mental Health,5148.0,Denied,Hi-Desert Medical,06/25/2024,M17.11
+CLM-070,Leah,Rivera,1990-09-10,500 W G St,Ontario,CA,91762,9091235671,lrivera@webmail.net,Physical Therapy,5221.5,In Review,Pomona Valley Hospital,08/07/2024,N39.0
+CLM-071,Grayson,Cooper,1977-04-23,1200 E B St,Ontario,CA,91762,7602346782,graysonc@email.com,Emergency,5295.0,Appealed,Inland Empire Medical Group,10/30/2024,Z00.00
+CLM-072,Hannah,Richardson,1994-12-05,600 W B St,Ontario,CA,91762,9513456789,hannah_richardson@companymail.com,Preventive,5368.5,Closed,Kaiser Permanente,12/05/2024,J06.9
+CLM-073,JULIAN,COX,1986-07-19,900 N Vine Ave,Ontario,CA,91764,9517234561,julian.cox@gmail.com,Medical,5442.0,Paid,Loma Linda Medical Center,01/19/2025,M54.5
+CLM-074,Zoey,Howard,1973-02-01,1500 E Airport Dr,Ontario,CA,91761,9518765432,,Dental,5515.5,Pending,Riverside University Health,03/06/2025,I10
+CLM-075,Levi,Ward,1989-09-14,400 N Turner Ave,Ontario,CA,91761,7605551234,leviw@hotmail.com,Vision,5589.0,Denied,St. Bernardine Medical,05/21/2025,E11.9
+CLM-076,Aria,Torres,1996-04-27,2000 W Holt Blvd,Ontario,CA,91762,9098887766,aria_torres@outlook.com,Pharmacy,5662.5,In Review,Arrowhead Regional,07/09/2025,F32.1
+CLM-077,NATHAN,PETERSON,1981-11-10,700 W D St,Ontario,CA,91762,9097654321,nathan.peterson@icloud.com,Mental Health,5736.0,Appealed,Desert Regional Medical,09/17/2025,J45.901
+CLM-078,Scarlett,Gray,1992-06-23,1300 N Euclid Ave,Ontario,CA,91762,9096543210,sgray@me.com,Physical Therapy,5809.5,Closed,Eisenhower Health,11/02/2025,K21.0
+CLM-079,Gabriel,Ramirez,1975-01-05,800 W F St,Ontario,CA,91762,9095432109,gabrielr@webmail.net,Emergency,5883.0,Paid,Hi-Desert Medical,02/14/2025,M17.11
+CLM-080,Lucy,James,1988-08-18,1600 N Turner Ave,Ontario,CA,91761,7604321098,lucy_james@email.com,Preventive,5956.5,Pending,Pomona Valley Hospital,04/28/2025,N39.0
+CLM-081,ANTHONY,WATSON,1997-03-31,400 E Emporia St,Ontario,CA,91761,7603210987,anthony.watson@companymail.com,Medical,6030.0,Denied,Inland Empire Medical Group,06/12/2025,Z00.00
+CLM-082,Eleanor,Brooks,1983-10-14,1100 N Central Ave,Ontario,CA,91762,9512345678,ebrooks@gmail.com,Dental,6103.5,In Review,Kaiser Permanente,08/26/2025,J06.9
+CLM-083,Dylan,Kelly,1991-05-27,2300 W Airport Dr,Ontario,CA,91761,9513457890,dylank@yahoo.com,Vision,6177.0,Appealed,Loma Linda Medical Center,10/14/2025,M54.5
+CLM-084,Paisley,Sanders,1978-12-10,600 N Vineyard Ave,Ontario,CA,91764,9094567891,paisley_sanders@hotmail.com,Pharmacy,6250.5,Closed,Riverside University Health,12/29/2025,I10
+CLM-085,CHRISTOPHER,PRICE,1985-07-23,1400 E Holt Ave,Ontario,CA,91761,7605678901,christopher.price@outlook.com,Mental Health,6324.0,Paid,St. Bernardine Medical,01/08/2024,E11.9
+CLM-086,Savannah,Bennett,1993-02-05,900 N Sultana Ave,Ontario,CA,91764,9516789012,sbennett@icloud.com,Physical Therapy,6397.5,Pending,Arrowhead Regional,03/15/2024,F32.1
+CLM-087,Josiah,Wood,1970-09-18,2500 E Riverside Dr,Ontario,CA,91761,9097890123,josiahw@me.com,Emergency,6471.0,Denied,Desert Regional Medical,05/01/2024,J45.901
+CLM-088,Hazel,Barnes,1987-04-01,700 W Emporia St,Ontario,CA,91761,7608901234,hazel_barnes@webmail.net,Preventive,6544.5,In Review,Eisenhower Health,07/19/2024,K21.0
+CLM-089,MATEO,ROSS,1994-11-14,1200 N Sultana Ave,Ontario,CA,91764,9519012345,mateo.ross@email.com,Medical,6618.0,Appealed,Hi-Desert Medical,09/26/2024,M17.11
+CLM-090,Violet,Henderson,1979-06-27,400 E B St,Ontario,CA,91762,9090123456,vhenderson@companymail.com,Dental,6691.5,Closed,Pomona Valley Hospital,11/11/2024,N39.0
+CLM-091,Ethan,Nguyen B,1995-03-12,880 W Base Line Rd,Rialto,CA,92376,7601234567,ethann@gmail.com,Vision,6765.0,Paid,Inland Empire Medical Group,01/14/2024,Z00.00
+CLM-092,Olivia,Torres B,1989-11-28,1234 E Foothill Blvd,Upland,CA,91786,9512346789,olivia_torres b@yahoo.com,Pharmacy,6838.5,Pending,Kaiser Permanente,03/22/2024,J06.9
+CLM-093,LIAM,PATEL B,1997-06-04,500 N Mountain Ave,Upland,CA,91786,9093457892,liam.patel b@hotmail.com,Mental Health,6912.0,Denied,Loma Linda Medical Center,05/08/2024,M54.5
+CLM-094,Emma,Jackson B,1986-09-17,2100 S Vineyard Ave,Ontario,CA,91761,7604568903,ejackson b@outlook.com,Physical Therapy,6985.5,In Review,Riverside University Health,07/16/2024,I10
+CLM-095,Noah,Hernandez B,1992-01-30,400 E Holt Blvd,Ontario,CA,91761,9515679014,noahh@icloud.com,Emergency,7059.0,Appealed,St. Bernardine Medical,09/03/2024,E11.9
+CLM-096,Ava,Moore B,1975-07-21,600 W Foothill Blvd,Pomona,CA,91767,9096780125,ava_moore b@me.com,Preventive,7132.5,Closed,Arrowhead Regional,11/19/2024,F32.1
+CLM-097,WILLIAM,TAYLOR B,1983-04-08,1000 E Mission Blvd,Pomona,CA,91766,7607891236,william.taylor b@webmail.net,Medical,7206.0,Paid,Desert Regional Medical,02/27/2024,J45.901
+CLM-098,Sophia,Thomas B,1990-10-15,2500 S Garey Ave,Pomona,CA,91766,9518902347,sthomas b@email.com,Dental,7279.5,Pending,Eisenhower Health,04/11/2024,K21.0
+CLM-099,James,Jackson B,1967-02-28,350 N Garey Ave,Pomona,CA,91767,9099013458,jamesj@companymail.com,Vision,7353.0,Denied,Hi-Desert Medical,06/25/2024,M17.11
+CLM-100,Isabella,White B,1994-08-11,1800 W Temple Ave,Pomona,CA,91768,7600124569,isabella_white b@gmail.com,Pharmacy,7426.5,In Review,Pomona Valley Hospital,08/07/2024,N39.0
