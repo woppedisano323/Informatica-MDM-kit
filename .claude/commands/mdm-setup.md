@@ -170,6 +170,60 @@ When a term below is used for the first time in a session, define it in one sent
 
 ---
 
+## Prerequisites Check
+
+Before greeting, verify the two Python packages are available:
+
+```python
+python3 -c "import openpyxl, reportlab; print('OK')"
+```
+
+If the check fails, print the following and stop:
+
+```
+⚠️  Missing Python packages — required before /mdm-setup can run.
+
+  Install both with:
+    pip install openpyxl reportlab
+
+  Then re-run:
+    /mdm-setup
+
+  openpyxl  — generates the Discovery Workbook (.xlsx)
+  reportlab — generates the Use Case Approval PDF and session artifacts
+```
+
+If the check passes, proceed to the greeting without printing anything about packages.
+
+---
+
+## Spreadsheet Viewer Guidance
+
+The skill chain produces .xlsx workbooks at every phase. These files must be opened, reviewed, and signed off between phases. Microsoft Excel is not required — any of the following work:
+
+| Tool | Platform | Cost |
+|------|----------|------|
+| Numbers | Mac | Free — pre-installed on macOS |
+| Google Sheets | Any (browser) | Free — upload .xlsx, edit, download back |
+| LibreOffice Calc | Mac / Windows / Linux | Free — full .xlsx support |
+| WPS Office | Mac / Windows | Free tier available |
+
+Print this guidance once — at the end of Phase 1, after the Discovery Workbook is first generated:
+
+```
+✓ MDM_Discovery_{Client}.xlsx created.
+
+  To open this workbook:
+    • Mac:     open with Numbers (pre-installed) or Excel
+    • Any OS:  upload to Google Sheets or use LibreOffice Calc
+    Microsoft Excel is not required — any spreadsheet app that
+    reads .xlsx files will work.
+```
+
+Do not repeat this guidance in subsequent phases.
+
+---
+
 ## Greeting
 
 When invoked, greet the consultant and get started immediately:
