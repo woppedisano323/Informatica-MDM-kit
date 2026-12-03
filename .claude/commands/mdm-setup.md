@@ -123,7 +123,7 @@ After filling Sheets 2–9, print:
   /mdm-operate ~/Downloads/MDM_Discovery_FsiDemo.xlsx
 
 The profiling results for this FSI scenario are in:
-  examples/FSI/MDM_Profile_DQ_FSI.xlsx
+  examples/PROFILE-TEST-001/MDM_Profile_DQ_FSI.xlsx
 ```
 
 ---
@@ -167,60 +167,6 @@ When a term below is used for the first time in a session, define it in one sent
 | **Smart Fields** | Predefined field types (Address, Phone, Electronic Address) that carry built-in DQ validation rules and require dictionary asset type privileges to execute at ingress. |
 | **Business Application** | The B360 layer that exposes MDM entities to end users and File Import; custom entities must be registered here before they appear in the entity picker. |
 | **Publish** | Activating a match model so it generates match keys for records as they load; records loaded before publish have no match keys and will never be matched. |
-
----
-
-## Prerequisites Check
-
-Before greeting, verify the two Python packages are available:
-
-```python
-python3 -c "import openpyxl, reportlab; print('OK')"
-```
-
-If the check fails, print the following and stop:
-
-```
-⚠️  Missing Python packages — required before /mdm-setup can run.
-
-  Install both with:
-    pip install openpyxl reportlab
-
-  Then re-run:
-    /mdm-setup
-
-  openpyxl  — generates the Discovery Workbook (.xlsx)
-  reportlab — generates the Use Case Approval PDF and session artifacts
-```
-
-If the check passes, proceed to the greeting without printing anything about packages.
-
----
-
-## Spreadsheet Viewer Guidance
-
-The skill chain produces .xlsx workbooks at every phase. These files must be opened, reviewed, and signed off between phases. Microsoft Excel is not required — any of the following work:
-
-| Tool | Platform | Cost |
-|------|----------|------|
-| Numbers | Mac | Free — pre-installed on macOS |
-| Google Sheets | Any (browser) | Free — upload .xlsx, edit, download back |
-| LibreOffice Calc | Mac / Windows / Linux | Free — full .xlsx support |
-| WPS Office | Mac / Windows | Free tier available |
-
-Print this guidance once — at the end of Phase 1, after the Discovery Workbook is first generated:
-
-```
-✓ MDM_Discovery_{Client}.xlsx created.
-
-  To open this workbook:
-    • Mac:     open with Numbers (pre-installed) or Excel
-    • Any OS:  upload to Google Sheets or use LibreOffice Calc
-    Microsoft Excel is not required — any spreadsheet app that
-    reads .xlsx files will work.
-```
-
-Do not repeat this guidance in subsequent phases.
 
 ---
 
@@ -287,13 +233,11 @@ Based on the answer to Q1, suggest the most likely pattern and confirm:
 ```
 Based on what you described, this sounds like a {pattern} deployment.
 
-  Customer 360 / Unified View      — one view of the customer across all systems
-  HCP Master / Provider Directory  — unified view of healthcare professionals
-                                     across payer, pharma, and credentialing systems
-  Marketing Deduplication          — clean lists for campaigns, dedup across platforms
-  Compliance / KYC / AML           — verified identity linked by regulatory IDs
-  Post-M&A Consolidation           — merge customers from acquired companies
-  Data Migration Hub               — cleansing layer before platform cutover
+  Customer 360 / Unified View  — one view of the customer across all systems
+  Marketing Deduplication      — clean lists for campaigns, dedup across platforms
+  Compliance / KYC / AML       — verified identity linked by regulatory IDs
+  Post-M&A Consolidation       — merge customers from acquired companies
+  Data Migration Hub           — cleansing layer before platform cutover
 
 Does that match, or is another pattern a better fit?
 ```
@@ -409,7 +353,6 @@ Standard open questions by pattern:
 | Pattern | Open questions to pre-populate |
 |---------|-------------------------------|
 | Customer 360 | Is there a single shared identifier across systems? What is the dedup tolerance (same name / address = same person)? Which system is authoritative for contact data? |
-| HCP Master / Provider Directory | Do sources provide NPI or DEA numbers as a shared identifier? Which system is authoritative (CMS NPI registry, credentialing system, pharma CRM)? What are the HIPAA data handling requirements? |
 | Post-M&A | What is the overlap % estimate between the two customer bases? Is there a mapping table from the acquired system? Which system wins on conflict? |
 | Compliance/KYC | Which regulatory frameworks apply (KYC, AML, GDPR, HIPAA)? Is there an authoritative compliance system of record? What are the retention requirements? |
 | Marketing Dedup | What campaign platform consumes the golden record? What is the acceptable false-positive rate for merges? |
@@ -614,6 +557,83 @@ Using `reportlab`, export Sheet 1 (Use Case Alignment) of `MDM_Discovery_{Client
 - Footer: "This document is locked. To revise, re-run /mdm-setup."
 
 Save as `MDM_Discovery_{Client}_UseCase_APPROVED.pdf` in the same directory as the workbook.
+
+**CRITICAL — ReportLab table cell requirement:**
+Every table cell that contains more than a short label MUST use a `Paragraph` object (from `reportlab.platypus`), not a plain string. Plain strings do not wrap in ReportLab tables — they overflow and print on top of adjacent cell text. Apply this to ALL tables in the PDF:
+- Use `Paragraph(text, style)` for every cell with multi-word or multi-sentence content
+- Use `Paragraph(text, header_style)` for column header cells
+- Do NOT pass raw strings to table cells except for single-word labels or numbers
+- Do NOT set fixed row heights — let ReportLab auto-size rows based on Paragraph content
+
+### C3a — Confirm Business Entity Names (Sheet 3 — before writing)
+
+Before generating any Sheet 3 content, the consultant must confirm the entity Display Names. This step is required because:
+- Entity names like "Customer" or "Supplier" almost certainly conflict with entities already in the org
+- The Internal ID is auto-generated from the Display Name and **cannot be changed after the entity is created**
+- A wrong name lives in the org permanently — the only fix is building a new entity from scratch
+
+**For each entity identified in Phase 1 (one at a time):**
+
+Suggest a client-prefixed name and show the Internal ID it will generate:
+
+```
+── ENTITY NAMING — {EntityRole} ─────────────────────────────────
+
+  Suggested Display Name:  {ClientPrefix}_{EntityRole}
+                           (e.g., MER_AccountMaster for Meridian's customer entity)
+
+  Internal ID MDM will generate:  {lowercase_slug}
+                                   (e.g., mer_accountmaster)
+
+  ⚠️  This Internal ID cannot be changed after the entity is created.
+       If you change the Display Name later, the Internal ID stays the same.
+       A generic name like "Customer" likely conflicts with an existing org entity.
+
+  Accept this name, or type your preferred name:
+  > _
+```
+
+Wait for each confirmation before moving to the next entity. Record the confirmed Display Name and the generated Internal ID. Derive the Internal ID by lowercasing the Display Name and replacing spaces with underscores — MDM uses the same slug logic.
+
+Write confirmed entity names to Sheet 3 only after all entities are approved.
+
+---
+
+### C3b — Field Model Review Gate (Sheet 3 — before writing field groups)
+
+🔴 Field structure is irreversible after records are loaded. Deleting a field after ingress drops all data in that field permanently. The root field vs. field group decision must be made correctly here — it cannot be undone once deployment begins.
+
+**For each planned data grouping in the entity, ask the consultant to confirm:**
+
+| Question | If YES | If NO |
+|---|---|---|
+| Can a record have more than one entry of this? (e.g., multiple addresses) | → Field Group | → Root fields |
+| Should these fields survive as a block in survivorship? | → Field Group | → Root fields |
+| Are these single-value attributes of the entity? | → Root fields | → Consider Field Group |
+
+**Common patterns:**
+- Address, Phone, Email → almost always Field Groups (a company or person can have multiple)
+- Name, Website, Industry, Revenue, Identifiers → almost always Root Fields (one value per record)
+- Logical groupings like "Core Identity" that contain single-value attributes → Root Fields, not Field Groups
+
+**Internal ID prefix rule:**
+All custom field and field group Internal IDs must use a client prefix (e.g., `x_`) to avoid collision with reserved system field names. Never use bare names like `company_name` — always `x_company_name`.
+
+Present this review table for each entity before writing Sheet 3:
+
+```
+Field Model Review — {Entity Display Name}
+─────────────────────────────────────────────────────────────────────
+Planned group/field    │ Multi-entry? │ Recommendation
+─────────────────────────────────────────────────────────────────────
+{entry from use case}  │ Yes / No     │ Field Group / Root fields
+...
+─────────────────────────────────────────────────────────────────────
+```
+
+Write confirmed decisions to Sheet 3 only after each line is approved. Do not write "field group" for any grouping the consultant confirms is single-value.
+
+---
 
 ### C3 — Fill Sheets 2–9
 

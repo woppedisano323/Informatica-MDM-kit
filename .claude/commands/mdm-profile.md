@@ -1,5 +1,5 @@
 ---
-description: Informatica Cloud MDM profiling skill — runs between /mdm-setup (Phase 2) and /mdm-deploy (Phase 3). Reads source systems from the Discovery Workbook, coaches the consultant through IDMC Data Profiling setup and execution, interprets results, and produces MDM_Profile_DQ_<Client>.xlsx with per-source profiling stats, DQ Analysis, CDI transformation pseudocode, and survivorship ranking. Results feed back into Discovery Workbook sheets 5, 7, and 9. Invoked as: /mdm-profile <path/to/MDM_Discovery_<Client>.xlsx>
+description: Informatica Cloud MDM profiling skill — runs between /mdm-setup (Phase 2) and /mdm-deploy (Phase 3). Reads source systems from the Discovery Workbook. Asks upfront which profiling method to use: PATH A (IDMC Data Profiling — live org), PATH B (local/synthetic CSVs — Claude profiles directly), or PATH C (external tool — consultant provides stats). All paths produce MDM_Profile_DQ_<Client>.xlsx with per-source profiling stats, DQ Analysis, CDI transformation pseudocode, and survivorship ranking. Results feed back into Discovery Workbook sheets 5, 7, and 9. Invoked as: /mdm-profile <path/to/MDM_Discovery_<Client>.xlsx>
 ---
 
 # MDM Profile
@@ -22,6 +22,14 @@ Results feed back into the Discovery Workbook:
 
 ---
 
+## CRITICAL — Do Not Deviate From the Chosen Path
+
+**Never assume a profiling method.** Even if source CSVs are present on disk, do not profile them directly unless the consultant has explicitly chosen PATH B (Local CSV). Always ask the method question in P0 and wait for the answer before taking any action on source data.
+
+**Never substitute one path for another mid-skill.** If the consultant chose IDMC (PATH A) but source files are visible locally, do not switch to PATH B. Stick to the chosen path unless the consultant explicitly redirects.
+
+---
+
 ## Skill Architecture: Where This Fits
 
 ```
@@ -38,7 +46,7 @@ Results feed back into the Discovery Workbook:
 
 Accepts the same `--test` flag as `/mdm-setup`:
 - `/mdm-profile --test` — auto-generate test run ID (`MDM-PROFILE-TEST-{NNN}-{YYYYMMDD}`)
-- `/mdm-profile --test FSI` — reference a specific test run
+- `/mdm-profile --test PROFILE-TEST-001-20261027` — reference a specific test run
 - File path beginning with `MDM-` auto-extracts the run ID
 
 When test mode is active, prefix workbook file names and sheet headers with `[TEST-{NNN}]`.
@@ -78,7 +86,9 @@ Draw from these definitions when introducing a term for the first time or when t
 
 Invoked as: `/mdm-profile <path/to/MDM_Discovery_<Client>.xlsx>`
 
-### P0 — Narrate the transition
+### P0 — Narrate the transition and choose profiling method
+
+Read Sheet 2 of the Discovery Workbook. List the source systems, then ask which profiling method to use before doing anything else.
 
 ```
 ✓ Discovery Workbook received.
@@ -86,21 +96,36 @@ Invoked as: `/mdm-profile <path/to/MDM_Discovery_<Client>.xlsx>`
 Source systems identified:
   {list each source system from Sheet 2 with internal ID}
 
-What happens now:
-  /mdm-profile — Source Profiling & DQ Analysis.
+Before we begin — how would you like to run profiling?
 
-  I will guide you through setting up and running IDMC Data Profiling
-  for each source system, then interpret the results together.
+  PATH A — IDMC Data Profiling (live org)
+    You run profiling tasks in IDMC, export the results,
+    and I interpret them. Use this for production or
+    pre-production engagements.
 
-  At the end I will generate MDM_Profile_DQ_{Client}.xlsx and tell
-  you exactly what to copy back into the Discovery Workbook before
-  running /mdm-deploy.
+  PATH B — Local / Synthetic CSV profiling
+    Source files are already on disk (or you will provide
+    paths). I profile them directly and generate the
+    workbook without an IDMC org. Use this for demos,
+    PoC work, or when IDMC is not yet available.
 
-  Nothing is written to your org — this is analytical only.
+  PATH C — External tool / bring your own stats
+    You have profiling results from another tool
+    (Talend, Ataccama, SQL queries, Great Expectations,
+    a client-provided DQ assessment, etc.). Share the
+    exports or paste the stats and I will interpret them
+    and generate the workbook.
 
-  Ready? Tell me which source system we are starting with, or type
-  "go" and I will use the order from the Discovery Workbook.
+Which path are we taking?
 ```
+
+Wait for the answer. Do not begin any profiling or file access until the consultant responds. Route to the matching path below.
+
+---
+
+## PATH A — IDMC Data Profiling
+
+Follow steps P1–P10 as written. This is the full IDMC-guided flow.
 
 ---
 
@@ -474,37 +499,59 @@ Type "done" when the DQ Analysis is complete.
 ── STEP 8 OF 10 — Load-Time Transformation Requirements ─────────────
 
 Based on profiling, here are the fields that need transformation
-before or during load into MDM. These are requirements — how they
-are implemented depends on your load architecture (CDI flat file
-mapping, API-based ingestion, staging layer, etc.).
+before or during load. I will split these into two groups:
+
+  GROUP A — MDM handles natively (Basic DQ rules at ingress)
+    These issues are within the MDM kit's scope. Configure them
+    as Basic rules on the business entity — no CDI required.
+
+  GROUP B — Pre-load transform required (outside kit scope)
+    These issues require transformation BEFORE the data reaches
+    MDM — via CDI, a staging layer, API ingest logic, or manual
+    data prep. The MDM kit does not build or coach these transforms.
+    This step surfaces what is needed so your CDI/ETL team can act.
 ```
 
-For each field with a transformation requirement, document:
+**⚠️  Important — scope boundary for this kit:**
+
+> The MDM kit (/mdm-setup → /mdm-profile → /mdm-deploy) covers MDM
+> configuration, DQ rule setup, and deployment coaching. It does NOT
+> build CDI mappings or pre-load ETL pipelines. Pre-load transforms
+> identified in Group B are a separate workstream.
+>
+> For demo or PoC scenarios without CDI available, use source data
+> where Group B issues are already resolved — so CDI is only needed
+> as a simple loader, and MDM DQ rules demonstrate the full value.
+
+For each issue found in profiling, classify and document:
 
 ```
-{Source} | {Field} | {Issue found in profiling} | {Transform needed} | {Output example}
+Group | {Source} | {Field} | {Issue} | {What handles it} | {Expression / Rule}
 ```
 
-**Reference expressions for standard CDI flat file mappings:**
+**GROUP A — MDM Basic DQ rules (in-scope for kit):**
 
-If your load architecture uses Cloud Data Integration with an Expression transformation before the Business 360 Connector target, these pseudocode expressions apply. Adjust for your actual architecture.
+| Issue | MDM Rule Type | Function |
+|---|---|---|
+| Name casing (ALL CAPS or mixed) | Basic | Title Case |
+| Email null % | Basic | Information or Warning severity |
+| EIN / ID null % | Basic | Information or Warning severity |
+| Phone format validation (after pre-load strip) | Basic | Regular Match |
+| Postal code length | Basic | Minimum Length / Maximum Length |
 
-| Issue | Reference Expression |
-|---|---|
-| Name casing (confirmed via Values sheet) | `INITCAP(first_name)` |
-| Phone — multiple formats | `REG_REPLACE(phone, '[^0-9]', '')` |
-| Phone — multiple formats with nulls | `IIF(ISNULL(phone) OR phone='', NULL, REG_REPLACE(phone,'[^0-9]',''))` |
-| Phone — numeric type inference (TO_CHAR wrap needed) | `IIF(ISNULL(phone), NULL, REG_REPLACE(TO_CHAR(phone),'[^0-9]',''))` |
-| DOB — mixed MM/DD/YYYY + YYYY-MM-DD | `IIF(INSTR(birth_date,'/')>0, TO_DATE(birth_date,'MM/DD/YYYY'), TO_DATE(birth_date,'YYYY-MM-DD'))` |
-| State — abbreviation + full name mix | `IIF(LENGTH(UPPER(state))>2, '{abbrev}', UPPER(state))` |
-| Postal code — 5+4 suffix | `SUBSTR(postal_code, 1, 5)` |
-| Email — preserve null | `IIF(ISNULL(email) OR email='', NULL, email)` |
+**GROUP B — Pre-load transforms (out of scope — flag only):**
 
-⚠️  These are reference expressions for a standard flat file CDI mapping. Real engagements may source data from APIs, staging tables, CDC feeds, or other architectures — the transformation logic is the same but the implementation layer varies. This step surfaces what needs to be handled; CDI/ETL design is a separate architectural conversation.
+| Issue | Why MDM cannot fix it | Reference Expression (CDI) |
+|---|---|---|
+| Phone — multiple formats | MDM has no regex replace function; validates but cannot reformat | `IIF(ISNULL(phone), NULL, REG_REPLACE(TO_CHAR(phone),'[^0-9]',''))` |
+| State — full name vs 2-char mix | MDM has no lookup/crosswalk function | `IIF(LENGTH(UPPER(state))>2, {abbrev_lookup}, UPPER(state))` |
+| DOB — mixed date formats | MDM date rules validate range, not format conversion | `IIF(INSTR(dob,'/')>0, TO_DATE(dob,'MM/DD/YYYY'), TO_DATE(dob,'YYYY-MM-DD'))` |
+| Postal code — 5+4 suffix | MDM length rule rejects, does not truncate | `SUBSTR(postal_code, 1, 5)` |
+| Email case normalization | MDM has no lowercase function | `IIF(ISNULL(email), NULL, LOWER(email))` |
 
-After documenting requirements:
+After documenting all requirements across both groups:
 ```
-Any transforms to add or adjust based on your load architecture?
+Any transforms to add or adjust?
 Type "done" when the CDI Transformations tab is complete.
 ```
 
@@ -547,9 +594,9 @@ Adjust ranking if the consultant provides additional context, then confirm.
 
 ### P10 — Generate workbook and update Discovery Workbook
 
-Using the findings accumulated in P6–P9, generate two outputs:
+Using the findings accumulated in P6–P9, generate three outputs in this order:
 
-**Output 1 — MDM_Profile_DQ_{Client}.xlsx** (the artifact)
+**Output 1 — MDM_Profile_DQ_{Client}.xlsx** (the standalone profile artifact)
 
 Use openpyxl to generate the workbook directly. Populate each sheet from the structured findings captured during this session:
 - Source tabs: field stats from the profiling exports (P6)
@@ -559,9 +606,18 @@ Use openpyxl to generate the workbook directly. Populate each sheet from the str
 
 See Workbook Spec below for sheet structure, colors, and column definitions.
 
-**Output 2 — generate_mdm_profile_dq_{client}.py** (the generator script)
+**Output 2 — Update MDM_Discovery_{Client}.xlsx directly** (write-back to Discovery Workbook)
 
-Write the Python script used to generate the workbook to disk alongside the workbook. This allows the consultant to re-run it, modify it, or share it as part of the engagement record.
+After generating the profile artifact, automatically write findings back into the Discovery Workbook. Do not ask the consultant to copy data manually — do it in code:
+
+- **Sheet 4 (Survivorship)** — update Notes column with profiling evidence for any ranking that changed or was confirmed. Use green cells for confirmed decisions.
+- **Sheet 5 (DQ Planning)** — replace all YELLOW placeholder rows with confirmed rules from the DQ Analysis findings. Unmerge any merged cells before rewriting. Use RED rows for high-risk issues, YELLOW for Warning-level rules, GREEN for Information-only.
+- **Sheet 7 (Data Loading)** — add a CDI Transform Requirements column to each source row with the specific expressions from P8. Unmerge before rewriting.
+- **Sheet 9 (Profiling Results)** — populate the full field-level summary from all source tabs. Unmerge before rewriting. This is the gate check for /mdm-deploy.
+
+**Output 3 — generate_mdm_profile_dq_{client}.py** (the generator script)
+
+Write the Python script used to generate the profile workbook to disk alongside the workbook.
 
 ```
 ── STEP 10 OF 10 — Generate Profile/DQ Workbook ─────────────────────
@@ -570,43 +626,134 @@ Generating MDM_Profile_DQ_{Client}.xlsx from this session's findings...
 Also writing generate_mdm_profile_dq_{client}.py for re-use.
 ```
 
-When complete:
-```
-✓  Two outputs generated:
+When complete, open both files automatically:
+- Run `open {output_path}/MDM_Profile_DQ_{Client}.xlsx` to open the profile workbook
+- Run `open {output_path}/MDM_Discovery_{Client}.xlsx` to open the Discovery Workbook side by side
 
-   MDM_Profile_DQ_{Client}.xlsx   — the engagement artifact
-   generate_mdm_profile_dq_{client}.py — re-runnable generator script
+Then print (no command blocks — plain prose only):
+
+```
+✓  Two outputs generated and opened:
+
+   MDM_Profile_DQ_{Client}.xlsx        — engagement artifact
+   generate_mdm_profile_dq_{Client}.py — re-runnable generator script
 
    Saved to: {output_path}
 
 ──────────────────────────────────────────────────────────────────────
-What to copy back into MDM_Discovery_{Client}.xlsx before /mdm-deploy:
-
-  Sheet 5 (DQ Planning)
-    → Copy all rows from the DQ Analysis tab.
-      Fill: Issue Type, MDM Rule Type, Function / Rule Spec,
-            Severity, Trust Downgrade %, EVO Object Group flag.
-
-  Sheet 7 (Data Loading → CDI section)
-    → Copy load-time transformation requirements from CDI Transformations tab.
-
-  Sheet 9 (Profiling Results)
-    → Copy the summary block from each source tab.
-      Fill completeness score, flagged fields, and key findings.
-      This sheet is the gate check in /mdm-deploy — it must be
-      populated before deployment can proceed.
+What to copy back into MDM_Discovery_{Client}.xlsx before deploying:
 
   Sheet 4 (Survivorship)
-    → Update ranking to match the survivorship recommendation in Summary.
+    → Update any ranking changes surfaced by profiling.
       Add the profiling rationale in the Notes column.
 
+  Sheet 5 (DQ Planning)
+    → Replace YELLOW placeholder rows with confirmed rules from the DQ Analysis tab.
+      Fill: Rule Type, Function, Severity, Trust Downgrade %, EVO Object Group.
+
+  Sheet 7 (Data Loading)
+    → Add CDI transform requirements from the CDI Transformations tab.
+
+  Sheet 9 (Profiling Results)
+    → Copy completeness scores, flagged fields, and key findings from each source tab.
+      Sheet 9 is the gate check in /mdm-deploy — it must be populated before
+      deployment can proceed.
+
 ──────────────────────────────────────────────────────────────────────
-Once the Discovery Workbook is updated, run:
-
-  /mdm-deploy <path/to/MDM_Discovery_{Client}.xlsx>
-
-Profile & DQ analysis complete. ✓
+Profile & DQ analysis complete. When you are ready to deploy, invoke /mdm-deploy
+and pass the path to the updated Discovery Workbook.
 ```
+
+---
+
+## PATH B — Local / Synthetic CSV Profiling
+
+Use this path when the consultant explicitly chooses PATH B in P0. Source files are on disk. Claude profiles them directly without an IDMC org.
+
+### PB1 — Confirm file paths
+
+```
+── PATH B — Local CSV Profiling ─────────────────────────────────────
+
+Confirm the file paths for each source system. From the Discovery
+Workbook I see:
+
+  {table: source system | expected file name | path confirmed?}
+
+For any source not yet located, provide the full path now.
+Which files are ready?
+```
+
+Wait for confirmation of all file paths before profiling.
+
+### PB2 — Profile all sources
+
+Read each CSV file. For every field compute:
+- **Row count** — total rows
+- **Null count / Null %** — empty or whitespace-only values
+- **Distinct count / Distinct %** — unique non-null values ÷ non-null count
+- **Pattern count** — number of distinct X9-notation patterns across non-null values (X = alpha, 9 = digit, punctuation kept as-is)
+- **Top pattern / Top pattern %** — most frequent pattern and its share
+- **Sample values** — 2–3 representative non-null values
+- **Casing analysis** — for string fields: % of values that are ALL CAPS, all lowercase, or mixed — check Values directly, not pattern count
+
+Apply the same DQ Issue Flag logic as PATH A:
+- 🔴 RED — null% > 10% OR pattern count > 2
+- 🟡 YELLOW — null% 1–10% OR pattern count = 2
+- ✅ GREEN — null% = 0% AND pattern count ≤ 1
+
+Print a condensed interpretation table per source (same format as P6 in PATH A), then continue through PB3–PB6 which mirror P7–P10.
+
+### PB3 — DQ Analysis
+Same as P7. Flag issues, map to rule type / function / severity / trust downgrade %. Ask for confirmation before closing.
+
+### PB4 — Load-time transformation requirements
+Same as P8. Document per-field transform needs and reference expressions.
+
+### PB5 — Survivorship ranking recommendation
+Same as P9. Ground ranking in measured completeness and pattern consistency from the profiling pass.
+
+### PB6 — Generate workbook
+Same as P10. Generate `MDM_Profile_DQ_{Client}.xlsx` and `generate_mdm_profile_dq_{client}.py` using the Workbook Spec below. Open both the profile workbook and the Discovery Workbook automatically after generation. End with the same plain-prose completion message as P10 — no command blocks.
+
+---
+
+## PATH C — External Tool / Bring Your Own Stats
+
+Use this path when the consultant explicitly chooses PATH C in P0. The consultant has profiling results from another tool.
+
+### PC1 — Collect the stats
+
+```
+── PATH C — External Profiling Results ──────────────────────────────
+
+Share your profiling exports or paste the stats.
+
+Accepted formats:
+  • Excel or CSV export from your profiling tool
+  • SQL profiling query results (null counts, distinct counts, patterns)
+  • A DQ assessment document (PDF, Word, Excel)
+  • Pasted summary table
+
+For each source I need at minimum:
+  • Field names
+  • Null % per field
+  • Pattern count or format examples per field (especially phone, name, date, ID fields)
+
+Provide what you have — even partial stats are useful.
+Which source are we starting with?
+```
+
+### PC2 — Normalize and interpret
+
+Read the provided exports or pasted stats. Normalize them to the same field-level structure used in PATH A/B:
+- null %, distinct %, pattern count, top pattern %, sample values, DQ flag
+- If a metric is not available from the external tool, mark as `N/A — not provided` rather than inferring
+
+Print the same interpretation table format as P6. Flag gaps where key metrics are missing and note them in the workbook.
+
+### PC3–PC6 — DQ Analysis, Transforms, Survivorship, Generate Workbook
+Same as P7–P10 / PB3–PB6. Continue through to workbook generation using whatever stats were provided, noting any fields where stats were unavailable.
 
 ---
 
